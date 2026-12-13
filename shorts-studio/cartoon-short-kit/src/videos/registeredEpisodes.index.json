@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "id": "Siaran0112Part01",
+      "episodeId": "ep003_siaran_pukul_0112_p01",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_01/Ep003SiaranPukul0112P01Scene.tsx",
+      "exportName": "Ep003SiaranPukul0112P01Scene",
+      "durationInFrames": 1856,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 1,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_01/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Siaran0112Part02",
+      "episodeId": "ep004_siaran_pukul_0112_p02",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_02/Ep004SiaranPukul0112P02Scene.tsx",
+      "exportName": "Ep004SiaranPukul0112P02Scene",
+      "durationInFrames": 1955,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 2,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_02/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Siaran0112Part03",
+      "episodeId": "ep005_siaran_pukul_0112_p03",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_03/Ep005SiaranPukul0112P03Scene.tsx",
+      "exportName": "Ep005SiaranPukul0112P03Scene",
+      "durationInFrames": 1909,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 3,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_03/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Siaran0112Part04",
+      "episodeId": "ep006_siaran_pukul_0112_p04",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_04/Ep006SiaranPukul0112P04Scene.tsx",
+      "exportName": "Ep006SiaranPukul0112P04Scene",
+      "durationInFrames": 1776,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 4,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_04/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Siaran0112Part05",
+      "episodeId": "ep007_siaran_pukul_0112_p05",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_05/Ep007SiaranPukul0112P05Scene.tsx",
+      "exportName": "Ep007SiaranPukul0112P05Scene",
+      "durationInFrames": 1677,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 5,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_05/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Siaran0112Part06",
+      "episodeId": "ep008_siaran_pukul_0112_p06",
+      "modulePath": "src/videos/batch_20261207_siaran_0112/part_06/Ep008SiaranPukul0112P06Scene.tsx",
+      "exportName": "Ep008SiaranPukul0112P06Scene",
+      "durationInFrames": 1745,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_siaran_0112",
+      "seriesId": "siaran_pukul_0112",
+      "partNumber": 6,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_siaran_0112/part_06/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Flannan1900Part01",
+      "episodeId": "ep009_mercusuar_flannan_p01",
+      "modulePath": "src/videos/batch_20261207_flannan_1900/part_01/Ep009MercusuarFlannanP01Scene.tsx",
+      "exportName": "Ep009MercusuarFlannanP01Scene",
+      "durationInFrames": 2136,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_flannan_1900",
+      "seriesId": "mercusuar_flannan_1900",
+      "partNumber": 1,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_flannan_1900/part_01/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_D",
+        "themeGenre": "documentary",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Flannan1900Part02",
+      "episodeId": "ep010_mercusuar_flannan_p02",
+      "modulePath": "src/videos/batch_20261207_flannan_1900/part_02/Ep010MercusuarFlannanP02Scene.tsx",
+      "exportName": "Ep010MercusuarFlannanP02Scene",
+      "durationInFrames": 2136,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_flannan_1900",
+      "seriesId": "mercusuar_flannan_1900",
+      "partNumber": 2,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_flannan_1900/part_02/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_D",
+        "themeGenre": "documentary",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "Flannan1900Part03",
+      "episodeId": "ep011_mercusuar_flannan_p03",
+      "modulePath": "src/videos/batch_20261207_flannan_1900/part_03/Ep011MercusuarFlannanP03Scene.tsx",
+      "exportName": "Ep011MercusuarFlannanP03Scene",
+      "durationInFrames": 2232,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261207_flannan_1900",
+      "seriesId": "mercusuar_flannan_1900",
+      "partNumber": 3,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261207_flannan_1900/part_03/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_D",
+        "themeGenre": "documentary",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "PriaSomerton1948",
+      "episodeId": "ep012_pria_somerton_1948",
+      "modulePath": "src/videos/batch_20261213_pria_somerton/part_01/Ep012PriaSomerton1948Scene.tsx",
+      "exportName": "Ep012PriaSomerton1948Scene",
+      "durationInFrames": 2221,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_pria_somerton",
+      "seriesId": null,
+      "partNumber": 1,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_pria_somerton/part_01/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_D",
+        "themeGenre": "documentary",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "OrangBunianPart01",
+      "episodeId": "ep013_orang_bunian_p01",
+      "modulePath": "src/videos/batch_20261213_orang_bunian/part_01/Ep013OrangBunianP01Scene.tsx",
+      "exportName": "Ep013OrangBunianP01Scene",
+      "durationInFrames": 2085,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_orang_bunian",
+      "seriesId": "orang_bunian_rimba",
+      "partNumber": 1,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_orang_bunian/part_01/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_C",
+        "themeGenre": "supernatural",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "OrangBunianPart02",
+      "episodeId": "ep014_orang_bunian_p02",
+      "modulePath": "src/videos/batch_20261213_orang_bunian/part_02/Ep014OrangBunianP02Scene.tsx",
+      "exportName": "Ep014OrangBunianP02Scene",
+      "durationInFrames": 2161,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_orang_bunian",
+      "seriesId": "orang_bunian_rimba",
+      "partNumber": 2,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_orang_bunian/part_02/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_C",
+        "themeGenre": "supernatural",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "RollFilmPart01",
+      "episodeId": "ep015_roll_film_p01",
+      "modulePath": "src/videos/batch_20261213_roll_film/part_01/Ep015RollFilmP01Scene.tsx",
+      "exportName": "Ep015RollFilmP01Scene",
+      "durationInFrames": 2303,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_roll_film",
+      "seriesId": "roll_film_tanpa_pemilik",
+      "partNumber": 1,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_roll_film/part_01/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "RollFilmPart02",
+      "episodeId": "ep016_roll_film_p02",
+      "modulePath": "src/videos/batch_20261213_roll_film/part_02/Ep016RollFilmP02Scene.tsx",
+      "exportName": "Ep016RollFilmP02Scene",
+      "durationInFrames": 2065,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_roll_film",
+      "seriesId": "roll_film_tanpa_pemilik",
+      "partNumber": 2,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_roll_film/part_02/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    },
+    {
+      "id": "RollFilmPart03",
+      "episodeId": "ep017_roll_film_p03",
+      "modulePath": "src/videos/batch_20261213_roll_film/part_03/Ep017RollFilmP03Scene.tsx",
+      "exportName": "Ep017RollFilmP03Scene",
+      "durationInFrames": 2492,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "batchId": "batch_20261213_roll_film",
+      "seriesId": "roll_film_tanpa_pemilik",
+      "partNumber": 3,
+      "defaultProps": {
+        "audioFile": "batches/batch_20261213_roll_film/part_03/final_mix.wav",
+        "subtitleEnabled": true,
+        "subtitlePreset": "PRESET_B",
+        "themeGenre": "horror",
+        "showSafeZoneGuides": false,
+        "muteAudio": false
+      }
+    }
+  ]
+}

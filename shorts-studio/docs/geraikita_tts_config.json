@@ -1,0 +1,181 @@
+{
+  "$schema_note": "Centralized non-secret configuration for GeraiKita AI — ElevenLabs TTS (future production ONLY). NEVER store real API keys here; load GERAIKITA_API_KEY from gitignored `.env`.",
+  "schema_version": "2.1.0",
+  "provider_id": "geraikita_elevenlabs",
+  "manifest_provider_id": "geraikita",
+  "display_name": "GeraiKita AI — ElevenLabs TTS",
+  "status": "active_forward_only_new_batches_after_legacy_qa",
+  "documentation": {
+    "speech_api": "https://ai.geraikita.com/docs/suara",
+    "authentication": "https://ai.geraikita.com/docs/autentikasi"
+  },
+  "api": {
+    "method": "POST",
+    "endpoint": "https://ai.geraikita.com/v1/audio/speech",
+    "api_key_env_var": "GERAIKITA_API_KEY",
+    "auth_header_template": "Authorization: Bearer ${GERAIKITA_API_KEY}",
+    "content_type": "application/json",
+    "model": "elevenlabs-tts",
+    "response_format": "mp3",
+    "response_type": "raw_mp3_binary_not_json",
+    "voice_case_insensitive": true,
+    "allowed_wire_fields": [
+      "model",
+      "voice",
+      "input",
+      "response_format"
+    ],
+    "unsupported_wire_fields_forbidden": [
+      "speed",
+      "speaking_rate",
+      "pitch",
+      "emotion",
+      "style",
+      "delivery",
+      "ssml",
+      "prosody",
+      "voice_settings",
+      "language",
+      "speech_metadata"
+    ]
+  },
+  "limits_and_pricing": {
+    "hard_max_input_chars_per_request": 1000,
+    "default_target_chunk_chars": 925,
+    "recommended_chunk_range_chars": [900, 950],
+    "default_timeout_seconds": 120,
+    "timeout_note": "Verified in 2026-12-08 21-voice audition: 'arnold' took 61.6 s (and 'adam' 63.6 s) on a 782-char Indonesian script; 120 s prevents false UNKNOWN_REMOTE_RESULT timeouts.",
+    "documented_cost_gp_per_successful_request": 100,
+    "failed_or_rejected_requests_billed": false,
+    "actual_charge_response_header": "X-Geraikita-GP-Charged",
+    "separate_estimate_from_actual_charge": true
+  },
+  "voice_selection": {
+    "mode": "explicit_batch_level_user_choice",
+    "require_explicit_user_choice": true,
+    "silent_default_voice_forbidden": true,
+    "automatic_category_mapping_enabled": false,
+    "one_voice_per_batch_all_episodes": true,
+    "allow_mixing_voices_in_batch": false,
+    "immutable_after_batch_creation": true,
+    "immutable_after_partial_tts": true,
+    "manifest_tts_schema_example": {
+      "provider": "geraikita",
+      "model": "elevenlabs-tts",
+      "voice_name": "Laura",
+      "voice_id": "laura"
+    }
+  },
+  "voice_options": {
+    "laura": {
+      "name": "Laura",
+      "voice_id": "laura"
+    },
+    "arnold": {
+      "name": "Arnold",
+      "voice_id": "arnold"
+    }
+  },
+  "documented_model_voices_21": [
+    "sarah",
+    "laura",
+    "alice",
+    "matilda",
+    "jessica",
+    "lily",
+    "river",
+    "george",
+    "roger",
+    "brian",
+    "charlie",
+    "callum",
+    "liam",
+    "will",
+    "eric",
+    "chris",
+    "daniel",
+    "bill",
+    "antoni",
+    "arnold",
+    "adam"
+  ],
+  "historical_superseded_category_voice_map_inactive": {
+    "$inactive_note": "SUPERSEDED — NOT USED FOR ANY NEW BATCH. Retained strictly for historical audit traceability.",
+    "fiction": "callum",
+    "folklore": "sarah",
+    "true_story": "liam"
+  },
+  "voice_rules": {
+    "single_consistent_voice_per_batch": true,
+    "single_consistent_voice_per_multipart_series": true,
+    "all_categories_follow_batch_voice": true,
+    "allow_random_voice_switch": false,
+    "allow_silent_fallback_to_other_voice_or_provider": false
+  },
+  "creative_direction_metadata_local_only": {
+    "tone": "mysterious, not sleepy",
+    "energy": "lively and engaging",
+    "tension_arc": "gradually increasing tension",
+    "hook_feel": "curiosity-building",
+    "language": "id-ID (clear Indonesian)",
+    "rhythm": "natural pauses and rhythm expressed through punctuation and paragraphing",
+    "non_transferable_gemini_controls": [
+      "Part.speech_metadata.style",
+      "Inline angle-bracket vocal tags (<short pause>, <whisper>, <sigh>, <gasp>)",
+      "Explicit speed / speaking_rate parameters",
+      "Explicit pitch / prosody / SSML markup",
+      "Native 24 kHz uncompressed PCM WAV binary response"
+    ]
+  },
+  "audio_assembly": {
+    "preserve_raw_mp3_chunks": true,
+    "ffmpeg_decode_target_sample_rate_hz": 24000,
+    "ffmpeg_decode_target_channels": 1,
+    "mix_master_sample_rate_hz": 48000,
+    "mix_master_channels": 2,
+    "verify_duration_and_integrity": true
+  },
+  "cache": {
+    "isolated_subdir_under_tts_cache": "geraikita",
+    "index_filename": "geraikita.cache.json",
+    "algorithm": "sha256",
+    "never_reuse_gemini_audio": true,
+    "identity_fields": [
+      "provider",
+      "model",
+      "voice",
+      "narration_hash",
+      "chunk_index",
+      "total_chunks",
+      "chunk_sha256",
+      "response_format"
+    ]
+  },
+  "error_handling": {
+    "handled_http_statuses": [400, 401, 402, 403, 404, 429, 502, 503],
+    "respect_retry_after_header": true,
+    "blind_retry_on_timeout_forbidden": true,
+    "uncertain_remote_state_label": "UNKNOWN_REMOTE_RESULT"
+  },
+  "migration_activation_gate": {
+    "policy": "forward_only_after_all_9_legacy_episodes_qa_passed",
+    "fail_closed_on_ambiguous_identity": true,
+    "freeze_provider_per_new_batch_manifest": true,
+    "legacy_provider": "google_gemini_developer_api",
+    "protected_legacy_batches": {
+      "batch_20261207_siaran_0112": [
+        "ep003_siaran_pukul_0112_p01",
+        "ep004_siaran_pukul_0112_p02",
+        "ep005_siaran_pukul_0112_p03",
+        "ep006_siaran_pukul_0112_p04",
+        "ep007_siaran_pukul_0112_p05",
+        "ep008_siaran_pukul_0112_p06"
+      ],
+      "batch_20261207_flannan_1900": [
+        "ep009_mercusuar_flannan_p01",
+        "ep010_mercusuar_flannan_p02",
+        "ep011_mercusuar_flannan_p03"
+      ]
+    }
+  }
+}

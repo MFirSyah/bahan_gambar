@@ -1,0 +1,41 @@
+{
+  "name": "cartoon-short-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Remotion + Three.js + React Three Fiber 2.5D/2D-on-3D Indonesian Episodic Animated Shorts Studio engine",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "node scripts/run-studio.mjs",
+    "test:unit": "tsx scripts/test-engine.ts",
+    "export:subtitles": "tsx scripts/export-dummy-subtitles.ts",
+    "export:episode-subs": "tsx scripts/export-episode-subtitles.ts",
+    "register:episode": "node scripts/register-composition.mjs",
+    "stills:episode": "node scripts/render-episode.mjs --stills",
+    "render:episode": "node scripts/render-episode.mjs --render",
+    "stills:smoke": "node scripts/render-smoke-stills.mjs",
+    "stills:bridge": "node scripts/bridge-stills.mjs",
+    "stills:subtitles": "node scripts/render-subtitle-presets.mjs",
+    "benchmark:mp4": "node scripts/run-mp4-benchmark.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.7.0",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "postprocessing": "^6.37.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548",
+    "three": "^0.179.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.179.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}

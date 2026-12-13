@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "example_short_001",
+  "audio_direction": "Voice B — Cinematic Mystery Narrator",
+  "narrator_voice": "Charon",
+  "created_at_utc": "2026-12-06T00:00:00Z",
+  "updated_at_utc": "2026-12-06T00:00:00Z",
+  "verified_all_assets_approved": false,
+  "usages": [],
+  "notes": "Isi melalui `python -m audio_library record-usage` (hanya menerima asset_id berstatus `approved`), lalu jalankan `python -m audio_library generate-credits` untuk membuat `audio_credits.md` dan `youtube_description_audio_credits.txt`."
+}

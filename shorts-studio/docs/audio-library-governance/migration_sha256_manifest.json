@@ -1,0 +1,2213 @@
+{
+  "migration_phase": "PHASE 3C.1",
+  "executed_at_utc": "2026-12-06T16:03:22.496196+00:00",
+  "procedure": "inventory_pre_hash -> copy2 -> independent_post_hash_verify -> update_catalogs_and_verify -> remove_verified_redundant_public_copies",
+  "total_files_moved": 244,
+  "total_bytes_moved": 122224660,
+  "all_sha256_verified_equal": true,
+  "failures": 0,
+  "counts_by_kind": {
+    "quarantine_mixkit_audio": 25,
+    "quarantine_melody_audio": 1,
+    "license_evidence_file": 197,
+    "official_license_snapshot": 21
+  },
+  "files": [
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/bgm/dark-ambient/dark-ambient-selpan-drone-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/dark-ambient/dark-ambient-selpan-drone-01.mp3",
+      "bytes": 6197797,
+      "sha256": "3d46ec4a1572e00a7da4b3e697067c7cbb07331bc5837758985ff95eda858267",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/bgm/psychological-suspense/psych-suspense-piano-horror-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/psychological-suspense/psych-suspense-piano-horror-01.mp3",
+      "bytes": 3617898,
+      "sha256": "f7ce9f4c051feacd95b1fd429a1852f4ac1ed81eb51b43c61b432d6ccdc607fd",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/bgm/psychological-suspense/investigation-feedback-dreams-02.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/psychological-suspense/investigation-feedback-dreams-02.mp3",
+      "bytes": 4780080,
+      "sha256": "13dff735e4cc2cc0a36c29f3492d92799f8f14f1d9ddae28a8bcf2544cc1470c",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/bgm/investigation/psych-suspense-echoes-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/investigation/psych-suspense-echoes-01.mp3",
+      "bytes": 9052021,
+      "sha256": "49842074dc06f05a40690c2b3af42bd32be76a5f6505a65cfe952b2fe1ccb5de",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_melody_audio",
+      "asset_id": "BGM-06",
+      "from": "cartoon-short-kit/public/audio-library/bgm/investigation/night-streets-suspense-cc0-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/melody_similarity_review/bgm/investigation/night-streets-suspense-cc0-01.mp3",
+      "bytes": 3273734,
+      "sha256": "4bb17590f70a05007a236c9818604763dfb176c16e1348bb75a2d016d1c91e76",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/bgm/escalation/escalation-torn-threads-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/escalation/escalation-torn-threads-01.mp3",
+      "bytes": 3714156,
+      "sha256": "1235607b51e5b94dbf6b837f4ad00cd19ff370ca110e90e6a6c8b9dadf0e6241",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/bgm/dark-reveal/dark-reveal-fallen-asper-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/bgm/dark-reveal/dark-reveal-fallen-asper-01.mp3",
+      "bytes": 9436800,
+      "sha256": "3d1d4ee42d13c167dcba407e52b57073b4e402cf68718662bef9cbe0a2fb4ef4",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/ambience/indoor/dark-cinematic-room-tone-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/indoor/dark-cinematic-room-tone-01.wav",
+      "bytes": 13230730,
+      "sha256": "13fef787b04d0340acd40a086eab44e6cbdaad502b14f624e0efb55622d161de",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/ambience/outdoor/wild-crickets-insects-ambience-02.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/outdoor/wild-crickets-insects-ambience-02.wav",
+      "bytes": 4588526,
+      "sha256": "dcf4574791c8c49a9e55d088b577a5132a7ae3bf14d0eadbefba8b8e789b8965",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/ambience/weather/light-rain-loop-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/weather/light-rain-loop-01.wav",
+      "bytes": 2646730,
+      "sha256": "0e90fa5f678cca6966e66477b75b8fe608bf845d54e4b3e3efff839b9cc6805e",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/ambience/weather/scary-graveyard-wind-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/weather/scary-graveyard-wind-01.wav",
+      "bytes": 2179948,
+      "sha256": "712e2f64ba56fed9a2aaeb9a9d693e7bfad8ba79eef52ff498103b94a81bd53d",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/ambience/abandoned-location/abandoned-suspense-ambience-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/abandoned-location/abandoned-suspense-ambience-01.wav",
+      "bytes": 11025704,
+      "sha256": "bd10c956cbcb55d9547d65545cc82b40a204b10264182745d2a115af5603e129",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/ambience/abandoned-location/horror-night-woods-ambience-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/ambience/abandoned-location/horror-night-woods-ambience-01.wav",
+      "bytes": 14490224,
+      "sha256": "9f623396410f8aba9ef85d7bc048272f6d5f2231c6bce51157db582d46625de4",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/sfx/footsteps/footsteps-corridor-tunnel-loop-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/sfx/footsteps/footsteps-corridor-tunnel-loop-01.wav",
+      "bytes": 1438600,
+      "sha256": "8df1ee4133fc84fc985b3d768c22d167d6eab3cdda7e11231ad21e5afdd555c6",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/sfx/psychological/heartbeat-slow-tension-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/sfx/psychological/heartbeat-slow-tension-01.wav",
+      "bytes": 7998100,
+      "sha256": "822be1b3de5bdd0774173c0da82272addd7e6dde0ff46079d9b74e323a539627",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/sfx/psychological/electric-flicker-crackles-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/sfx/psychological/electric-flicker-crackles-01.wav",
+      "bytes": 335956,
+      "sha256": "535de5faed51201031124a2c4d2615dcb26a1865e2715ff932066f136f4836a0",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/sfx/psychological/low-bass-rumble-hum-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/sfx/psychological/low-bass-rumble-hum-01.wav",
+      "bytes": 1234368,
+      "sha256": "55db3ca5c1d5245a7c57a389843dd339556deb0518d05cba772bf6f3ec0a67fa",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/transitions/risers/cinematic-suspense-swell-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/risers/cinematic-suspense-swell-01.wav",
+      "bytes": 2982386,
+      "sha256": "6cff66e20e1731cd4ecd183795f7decc3cc5a0450fc4c87da98fe31641af6bcf",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/transitions/risers/cinematic-subtle-riser-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/risers/cinematic-subtle-riser-01.wav",
+      "bytes": 454958,
+      "sha256": "66e155c95ef65f6fa34d3d4b238a505d5f4872c4599333178b1b6015af93e384",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/transitions/impacts/cinematic-whoosh-deep-impact-01.mp3",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/impacts/cinematic-whoosh-deep-impact-01.mp3",
+      "bytes": 167100,
+      "sha256": "ac9ff0628580ef9bb969c9e8282e299016fc563352ae2d86bd82070f3fee8926",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/transitions/impacts/deep-heartbeat-impact-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/impacts/deep-heartbeat-impact-01.wav",
+      "bytes": 612052,
+      "sha256": "6097c4b9350beb3f6af7cc078bc81c0dd28ba381315eca066063a1cf85507db2",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/transitions/impacts/suspense-cinematic-impact-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/impacts/suspense-cinematic-impact-01.wav",
+      "bytes": 1936372,
+      "sha256": "15583cbc68c0f6c93991aa06c288cc6e68dff28bb7bb35235fb06cc7f83bd2f7",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/transitions/whooshes/ghostly-whoosh-passing-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/whooshes/ghostly-whoosh-passing-01.wav",
+      "bytes": 663484,
+      "sha256": "38fd690ea73f10395eda31cc50c827d40887d79bf68d28af5a4fa89288e43967",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/transitions/whooshes/reverse-cinematic-whoosh-impact-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/whooshes/reverse-cinematic-whoosh-impact-01.wav",
+      "bytes": 2666456,
+      "sha256": "a6a4ef9386147b409e38bac1a94c1feac9d9a32fd366dc8d6cafa774c3431843",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/transitions/stingers/tension-glass-hit-sting-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/stingers/tension-glass-hit-sting-01.wav",
+      "bytes": 1248626,
+      "sha256": "75def6245c7235b852b33125a3bd062f3d94bdade66f1c7235a571b368d3ff8c",
+      "verified_match": true
+    },
+    {
+      "kind": "quarantine_mixkit_audio",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/transitions/stingers/metallic-sweep-sting-01.wav",
+      "to": "docs/audio-library-governance/quarantine/mixkit_pending_review/transitions/stingers/metallic-sweep-sting-01.wav",
+      "bytes": 732898,
+      "sha256": "35c1e1f83809f07e96705315d64d4bae659473c1d1d7c7ae4a9330b559462018",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-01/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-01/LICENSE_REFERENCE.txt",
+      "bytes": 706,
+      "sha256": "f763a837e08481be8fe4cc87a851c030961bc370dfc365a1c21b18ef94c5db13",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-01/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-01/asset_page.png",
+      "bytes": 148865,
+      "sha256": "c5f1e40360730978fbd9c90de5b032e002a579688685ee4850b766f93b69980f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-01/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-01/evidence.json",
+      "bytes": 460,
+      "sha256": "a116c4498b27d37e6ea20da4e08225246f1e74cff76a24369ba61b738848cc35",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-01/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-01/modal.html",
+      "bytes": 2759,
+      "sha256": "7cd12e1c99c85fa4b03b99dbdbcd66a67135412b948f397ea93bce65b0db059d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-01/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-01/provenance.json",
+      "bytes": 2647,
+      "sha256": "5e4c54b9ba4549ed50534c5c2c6a14309aea596c3042f6b9a4f2449f30ad2719",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-02/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-02/LICENSE_REFERENCE.txt",
+      "bytes": 725,
+      "sha256": "af2886bd4ecba79e4e09b3e026abb91d1671cbf2dfc00bf144bd60a1026447ad",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-02/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-02/asset_page.png",
+      "bytes": 197195,
+      "sha256": "ac2507b2f8ee723f88fde72b515e0f9126a2aab68f7debcb3935f90a6c3c363f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-02/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-02/page.html",
+      "bytes": 61194,
+      "sha256": "1e26b8e6e63a9c2ddf6de4bf5e5fde8621180414a3dae7da91e9641a55ebbf10",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-02/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-02/provenance.json",
+      "bytes": 2623,
+      "sha256": "17cc2b06240c9a90502a1a30327f235e55f7fe8d06fec4900f782846e861cb42",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-03/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-03/LICENSE_REFERENCE.txt",
+      "bytes": 713,
+      "sha256": "81f72d6ddb02b5c55b549d24d38ddd29da776911c3d17b4e48e2ea5a4a199808",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-03/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-03/asset_page.png",
+      "bytes": 201287,
+      "sha256": "fe5d5db0fda6e714c8dc227fc7a7450e4359008a326347ba7a194721fc658139",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-03/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-03/page.html",
+      "bytes": 60667,
+      "sha256": "ff062e880172522046f76e8713fbb108c1cc3de42ce6167d6a18e75ff3d113ea",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-03/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-03/provenance.json",
+      "bytes": 2593,
+      "sha256": "cddf3ff980c780309f210bc39cf4fa593b53de25eef4989bddbf5d5c1357d998",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-04/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-04/LICENSE_REFERENCE.txt",
+      "bytes": 718,
+      "sha256": "581e5f9f50b06c525adfd13abca0d12b56aec4a361dbad110456002d73ff9441",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-04/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-04/asset_page.png",
+      "bytes": 167857,
+      "sha256": "9ca00b075a83cf126613b8519b6b15232f8d5b6aa365bf9a75e0360ea3dbb96a",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-04/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-04/evidence.json",
+      "bytes": 495,
+      "sha256": "76491b3717217b6439f32f1f1d0e52b045e72b3732b5eae051ffb77a1053e380",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-04/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-04/modal.html",
+      "bytes": 2753,
+      "sha256": "fc83cd4f7441d901aa4d76bffd44d494ab55f78487dc6ee5ffc68736072b5bb1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-04/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-04/provenance.json",
+      "bytes": 2689,
+      "sha256": "b677360d4ddd73f5f5e81679c1933f5c2fd3a9d697c1b4b35e241ff4955ef7ec",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-05/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-05/LICENSE_REFERENCE.txt",
+      "bytes": 683,
+      "sha256": "55bd26f597a5b8267d095af7390aaaab5076f2c53d42952963884602076ba8f9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-05/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-05/asset_page.png",
+      "bytes": 198370,
+      "sha256": "0da863290125f7a837de03496e5fa7705429cfa23de3369beb0db3854ee2e29c",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-05/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-05/evidence.json",
+      "bytes": 476,
+      "sha256": "d89c88cf6f84c609ad4b4920ae0d041ec399d429af200e5dfef7b1fd1628dbee",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-05/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-05/modal.html",
+      "bytes": 2759,
+      "sha256": "209ce1c83ef17cc8eba81e20344d3c4d3b0538354b7c9dc496a2d8997e6a9176",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-05/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-05/provenance.json",
+      "bytes": 2780,
+      "sha256": "33c824b4e4048bdca63669ccbeb7a01fff5d277f6b3af78e4ccd10662cf281b8",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-06/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-06/LICENSE_REFERENCE.txt",
+      "bytes": 690,
+      "sha256": "d885491c407785c6d73667533d37ecdf3f7c39b20d597f9e50b79b44ae778ef0",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-06/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-06/asset_page.png",
+      "bytes": 177062,
+      "sha256": "2632dfef33485e88f73e1a3667e9115111f3160d7623795e631f875d50fd0cb7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-06/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-06/evidence.json",
+      "bytes": 451,
+      "sha256": "c75e0a40d535a9cc3db212680792d67ebcb1632740e19afd51da1d87e9e9bdc7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-06/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-06/modal.html",
+      "bytes": 2759,
+      "sha256": "a597dd2be40ed989bc88e05cf25db8242c1a593e38840466b306835ddae4c9e7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-06/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-06/provenance.json",
+      "bytes": 2626,
+      "sha256": "c647b098e8c09eb58e5a645fae13737d95504b562cc70c812d7c3e0536e7fb8f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-07/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-07/LICENSE_REFERENCE.txt",
+      "bytes": 709,
+      "sha256": "55dd7ff132e2a41870a9cb84bef8968bc345d0f2f3ef345d73830a320064feaf",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-07/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-07/asset_page.png",
+      "bytes": 148865,
+      "sha256": "c5f1e40360730978fbd9c90de5b032e002a579688685ee4850b766f93b69980f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-07/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-07/evidence.json",
+      "bytes": 500,
+      "sha256": "a02c026eb969d84eab44b55a904aadd6d0442bb72ef84df1e77c86d2aa013662",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-07/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-07/modal.html",
+      "bytes": 2759,
+      "sha256": "6eb20fb058589c375f1536deb38f02dfb39ad59bc030fe1d55930939da4bff26",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-07/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-07/provenance.json",
+      "bytes": 2681,
+      "sha256": "593da3d90dfb7517293fd491694bb27dd5af5ba84dcf835c87df432af97acad3",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-08/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-08/LICENSE_REFERENCE.txt",
+      "bytes": 686,
+      "sha256": "cd46b538b39d22dc424df7c5fb3e9f44953902292d5dc75eedae801105b9c32c",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-08/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-08/asset_page.png",
+      "bytes": 177062,
+      "sha256": "2632dfef33485e88f73e1a3667e9115111f3160d7623795e631f875d50fd0cb7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-08/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-08/evidence.json",
+      "bytes": 485,
+      "sha256": "02ce9f63a88406f80e91798388edbd4a81fb2dac4dbf0ada324f644c5cabeb3d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-08/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-08/modal.html",
+      "bytes": 2759,
+      "sha256": "24f5d32f2df7b9d355db6406b33b4e0c71be6689387984b2d2bbac66d0dbd697",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "AMB-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/AMB-08/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/AMB-08/provenance.json",
+      "bytes": 2667,
+      "sha256": "73be229153eb1a8ba7a9ac3742ad12efa033955c208facf16dca1f93f8d3056a",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-01/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-01/LICENSE_REFERENCE.txt",
+      "bytes": 623,
+      "sha256": "edca34546a6ea31a191f4a61f90baa9d029053754d414a0d1228ed3c907c7470",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-01/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-01/asset_page.png",
+      "bytes": 182196,
+      "sha256": "b955a42f29f2d59cbe6eb5d74d91a2fbca37e070b97edf313b391be0e0e83613",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-01/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-01/evidence.json",
+      "bytes": 903,
+      "sha256": "c6c180713c4d72c418904a59709d47dc35e082a7563bd95d0ba952e0a2e62763",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-01/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-01/modal.html",
+      "bytes": 2747,
+      "sha256": "8a283cd42655adf9decf68a0c0e2b7c1962339bd42a5d340d9d2bfe67e8478c5",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-01/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-01/provenance.json",
+      "bytes": 2664,
+      "sha256": "83b62ba1caa9662c67971b67ce5ab3e93d62e277416241e6a1940422561b244e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-02/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-02/LICENSE_REFERENCE.txt",
+      "bytes": 764,
+      "sha256": "287336cdeb8dca97faa257ea398f66922aec267aff79c3ba59b23637977e9122",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-02/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-02/asset_page.png",
+      "bytes": 139431,
+      "sha256": "ccfb9857d0bf234840fd224f4f81000db8a4fcc3665a4c5c76c78bbdf9b55b72",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-02/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-02/page.html",
+      "bytes": 38555,
+      "sha256": "4397914072a63be09dade1bc86b285e6a84600996db667df28167a983c7a580e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-02/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-02/provenance.json",
+      "bytes": 2649,
+      "sha256": "2156c3d233ed612f9e0881787211b743eabd54aaef6e0f1ebc4df36b2274bf42",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-03/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-03/LICENSE_REFERENCE.txt",
+      "bytes": 630,
+      "sha256": "4529f2baf4ce4e0684ba0d2ddf05c5f7cf3f0f771eb5b989407502d0b3ae9bc8",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-03/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-03/asset_page.png",
+      "bytes": 182196,
+      "sha256": "b955a42f29f2d59cbe6eb5d74d91a2fbca37e070b97edf313b391be0e0e83613",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-03/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-03/evidence.json",
+      "bytes": 916,
+      "sha256": "046ea67e93305a0df9b715823c1f54d60e47f6aac22bbcd0b4f2c0a0d869fb63",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-03/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-03/modal.html",
+      "bytes": 2747,
+      "sha256": "3d8d8831d1a2fe73e945905e249ba53ab6f4acf92f374eb78a50a0f82a671a5e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-03/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-03/provenance.json",
+      "bytes": 2708,
+      "sha256": "3bd5ded5bfd408fbbe40afbe36274f1f5829858adede757fce13f881269cede2",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-04/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-04/LICENSE_REFERENCE.txt",
+      "bytes": 637,
+      "sha256": "1d041552e094daed6a6283b8df34a91096925debad1902436133bbefd0b72052",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-04/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-04/asset_page.png",
+      "bytes": 185083,
+      "sha256": "4cbb28cb6712d5e1d59214528291e828dc66663172aaec2027f76142c83a9066",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-04/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-04/evidence.json",
+      "bytes": 922,
+      "sha256": "7c8f591f7fa7476d0784e6ca4f7f7e389ef1f590d2e99acc94046d0981ecd25e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-04/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-04/modal.html",
+      "bytes": 2747,
+      "sha256": "33e029a38624ad70519fd67778583de7f091d6af9ca7d3b46ff6418b2cf15f62",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-04/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-04/provenance.json",
+      "bytes": 2750,
+      "sha256": "e93e36a868b0a9701b07e9eed6683d6a391dad5a2f6d72de8c78dd4ee3019de1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-05/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-05/LICENSE_REFERENCE.txt",
+      "bytes": 617,
+      "sha256": "fdb823012598bbaa42cff75b218a4e00b878d671f657016485ba869c8f0e6cf7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-05/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-05/asset_page.png",
+      "bytes": 182196,
+      "sha256": "b955a42f29f2d59cbe6eb5d74d91a2fbca37e070b97edf313b391be0e0e83613",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-05/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-05/evidence.json",
+      "bytes": 897,
+      "sha256": "6ad77e05b779598a53edab434e949d0d2b72db6d0cc82396b68e934ea9f25840",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-05/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-05/modal.html",
+      "bytes": 2747,
+      "sha256": "a3a2564561fffe8bf2b0b42e3ecdf76ea40a4b6168e9bb4b44573081baa86e43",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-05/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-05/provenance.json",
+      "bytes": 2657,
+      "sha256": "5e9b57bce51f90934d8e3f36ccf4818437f1c5290d61067f615c64e88778e868",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-06/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-06/LICENSE_REFERENCE.txt",
+      "bytes": 753,
+      "sha256": "1b72023493c76ebb0c8c111c5b6665ce3ee90e771f38767125291d256cad5680",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-06/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-06/asset_page.png",
+      "bytes": 135787,
+      "sha256": "d5e095d72629c0aaaeca1440de4f5147ee221e67e1b5803de7a3693837d2ea88",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-06/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-06/page.html",
+      "bytes": 33702,
+      "sha256": "d2178df061f52242d88b2fbab29b85e1eafbbc7a648e8e74ebe7aa2184b3ae25",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-06/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-06/provenance.json",
+      "bytes": 2764,
+      "sha256": "056c40c7335d7f0a6e7a9c0e86e249d3ddf55b6619a81193574ddb9caa11fb7f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-07/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-07/LICENSE_REFERENCE.txt",
+      "bytes": 625,
+      "sha256": "921e2153c5b23b71e0583a43b32c0e0a77b51a7a6249a8924823ca192c5053c0",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-07/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-07/asset_page.png",
+      "bytes": 182196,
+      "sha256": "b955a42f29f2d59cbe6eb5d74d91a2fbca37e070b97edf313b391be0e0e83613",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-07/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-07/evidence.json",
+      "bytes": 906,
+      "sha256": "7a7d4825d1b8160713afb9b48ea8a83dbf84af3bc91a5de0c2bf61aa11797a05",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-07/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-07/modal.html",
+      "bytes": 2744,
+      "sha256": "ca9673d858764c42aa7bd7c22d27392a4df98a19196714cb7e6508dd20db5124",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-07/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-07/provenance.json",
+      "bytes": 2647,
+      "sha256": "90feba10f89ee53963357b523d1d77c7e28213a8b1d5914b4551fec667721f0e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-08/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-08/LICENSE_REFERENCE.txt",
+      "bytes": 632,
+      "sha256": "add1cf7782c7a0299c88ba31faffbb0a41a80e43415eedf3aeeb8ee3582df1bb",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-08/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-08/asset_page.png",
+      "bytes": 156226,
+      "sha256": "046c7a9a79dd88b63d49ee6116bca42fa0fecd2dd49fb1ce7b95920b289e4ff1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-08/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-08/evidence.json",
+      "bytes": 920,
+      "sha256": "89a5bae3ae3dc82d414ac609d5e27190e4b1e49b53fbed4d67cc64d81de7ba88",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-08/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-08/modal.html",
+      "bytes": 2747,
+      "sha256": "240a1c3e8520bdc8dee80b64c284ece8bfde0312e1c931e091a18388bcde4d0f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "BGM-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/BGM-08/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/BGM-08/provenance.json",
+      "bytes": 2669,
+      "sha256": "b256dbff5deb0e13390155a728a18baaef5bdea0187a5c31c726f2cb0366958b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-01/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-01/LICENSE_REFERENCE.txt",
+      "bytes": 705,
+      "sha256": "33c5f521b8bac9b39f81568bc5e46a8d576a1de4c49832d362b4e09c1ea8be53",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-01/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-01/asset_page.png",
+      "bytes": 211766,
+      "sha256": "8006de72e3e9e8ad613fe43eba464e37d9e21a88123707e4f5f3e2840492c488",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-01/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-01/page.html",
+      "bytes": 61211,
+      "sha256": "e2a7b1eb3a0db1ead09bc779c37f643c12d08ed3b8b932216c0959b28db15e24",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-01/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-01/provenance.json",
+      "bytes": 3127,
+      "sha256": "111da7be937d3e6d24acdbbc0e5002a5f153de1c870aeba042c945a6debd4056",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-02/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-02/LICENSE_REFERENCE.txt",
+      "bytes": 730,
+      "sha256": "a5ac1a443436e99d5ecaf2ec007c6ec32ae907e2e97735166c60f2826ae8e623",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-02/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-02/asset_page.png",
+      "bytes": 204888,
+      "sha256": "f8747d6dac33e1a31078dff97339e3390e9cc19c5c257c5629d7cee289bfb105",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-02/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-02/page.html",
+      "bytes": 64249,
+      "sha256": "93a04ca42ba030391f8f24d1e2d00a3a6da4c6a7c9fae29c8b6b2b523c22352f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-02/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-02/provenance.json",
+      "bytes": 2831,
+      "sha256": "8356a32724183d6c0e4d4465c85cab85eb993eb3378200372e3e881345584faf",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-03/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-03/LICENSE_REFERENCE.txt",
+      "bytes": 712,
+      "sha256": "b1ad7fb9039ae767f721815e3d3648dd49606b9de9bb51ba1116e580660ab7c7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-03/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-03/asset_page.png",
+      "bytes": 215154,
+      "sha256": "bbe34b3584521cd96570a2290a187886a5dbd8eba6ffff8cc18207419705deed",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-03/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-03/page.html",
+      "bytes": 62742,
+      "sha256": "e807651ab9df7e18218b0ad06348774fa1edd2679f0ec52c45e95638f3ee5ddd",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-03/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-03/provenance.json",
+      "bytes": 2748,
+      "sha256": "529ff54a359bfc788d044fc391e2d5e90c0c28a39edb882d95b7f280284fb20b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-04/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-04/LICENSE_REFERENCE.txt",
+      "bytes": 699,
+      "sha256": "2963ee76a2f4c0ee2ab76c6aade9ee1ee671173cb58ffb6f97039a1c47426f23",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-04/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-04/asset_page.png",
+      "bytes": 206786,
+      "sha256": "a58e8a26a24fcac8ee66c52cced90d35364a0d0634c28e082e6aaae447afb663",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-04/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-04/page.html",
+      "bytes": 60624,
+      "sha256": "5f10bbfcf55cb05ca943831dbc62799ed4f11643229a587aeae6a28c43f432ee",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-04/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-04/provenance.json",
+      "bytes": 2567,
+      "sha256": "a344fded70c35aab73e8d9a8ea319e9853985819656c9c00175bc3c0e5bf271c",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-05/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-05/LICENSE_REFERENCE.txt",
+      "bytes": 718,
+      "sha256": "6d3df950999cedfdd67826ca3e1be1fb06c2f8eb5d065809bd28c1dc598428af",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-05/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-05/asset_page.png",
+      "bytes": 216974,
+      "sha256": "6b60e9a70169f4d62539b827a8ff9c3fa311eb5d7ec83a104b9c51bc7fb8b3ab",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-05/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-05/page.html",
+      "bytes": 60769,
+      "sha256": "7113f27c9aeb279fdd173fde5d4f1cb8269199d3e16321c61b551f4c7a18d7fe",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-05/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-05/provenance.json",
+      "bytes": 3132,
+      "sha256": "904682b3fd755b6dd2afb41c7d0e1c0b8d58d6262d5effa6417beb55a0106cbe",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-06/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-06/LICENSE_REFERENCE.txt",
+      "bytes": 703,
+      "sha256": "bf735c8da335a49b9d08599e35528d441da8784005126dafb52020ae90dd814b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-06/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-06/asset_page.png",
+      "bytes": 360267,
+      "sha256": "b105484cec4b03dd9b62f7c72cb13dc2ca63c8c43711d155ff7caf3f00977e8d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-06/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-06/page.html",
+      "bytes": 62903,
+      "sha256": "e695a5f6e642b98bdf7092bf275d498534e0699bc83a407ec174d19697a774e9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-06/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-06/provenance.json",
+      "bytes": 2552,
+      "sha256": "361062041b76b14ef2d13404fa35ec10f0fc2fcb52674957de1e103a65438e12",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-07/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-07/LICENSE_REFERENCE.txt",
+      "bytes": 729,
+      "sha256": "6e8a19c91290ea6eadee8f53597c35ffae9616657ba5c67f4d125c7df9644ba1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-07/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-07/asset_page.png",
+      "bytes": 215025,
+      "sha256": "d6bdf9b3ff3f6f29e2cb2d0c7c81a9b4d7a782276f21d7ef78f00b0d9662bb93",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-07/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-07/page.html",
+      "bytes": 61791,
+      "sha256": "431129fae87716217d361c23404a64cfcb3ff493f7fef38a0251f18669f80b81",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-07/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-07/provenance.json",
+      "bytes": 2886,
+      "sha256": "fdc79db6ee14e19aa2df3a160ea00244da94f72659df2dfdaaafe5fb85ac748d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-08/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-08/LICENSE_REFERENCE.txt",
+      "bytes": 734,
+      "sha256": "b5df7ed9299b268650f1e5beba28b579ef878e3df64a8f9eae4b11fd124e7219",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-08/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-08/asset_page.png",
+      "bytes": 414178,
+      "sha256": "f60265a62f39a0eb1f9b3a0ac2f995ac38e7969713cbfcab00f4df58112518f9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-08/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-08/page.html",
+      "bytes": 63901,
+      "sha256": "cd2631655660b65f5c475aadd54a89e66d06cf7ae92ffc1bcfbe91070bf7442d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-08/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-08/provenance.json",
+      "bytes": 2597,
+      "sha256": "be1d1639062a5532b9f06f25459f1b29fd4f16e9891f7d9f033889eb27d910f9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-09/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-09/LICENSE_REFERENCE.txt",
+      "bytes": 737,
+      "sha256": "1f2a7206e3e7b4b130b857d226fdabe3d3ea399470486d8a5f2ae4475643b1c9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-09/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-09/asset_page.png",
+      "bytes": 217814,
+      "sha256": "bf45136b6886db318fa876e0dc22fdeba81d7f94986bc8a043104e4c091b1949",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-09/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-09/page.html",
+      "bytes": 62364,
+      "sha256": "8c61a986e3bc3c311b9b5a8c4e51c643ffce7cd42088b87afb0713345f2f5dd5",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-09/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-09/provenance.json",
+      "bytes": 2798,
+      "sha256": "d9c6eba76e7f37884822904c281d8ef3dad81e3407ee388fae951c014ba9d006",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-10/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-10/LICENSE_REFERENCE.txt",
+      "bytes": 697,
+      "sha256": "a13f4782fca8ed0a8b91efdab01665939da4f581114aae9ce5d1fba9c2cde90e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-10/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-10/asset_page.png",
+      "bytes": 202128,
+      "sha256": "681936ae4346cfc7ad8c14cfbed3584eef903398a69064bfd9f2ecb3fd58900d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-10/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-10/evidence.json",
+      "bytes": 445,
+      "sha256": "70ef59c07d5079938b532f877b9b3faae3af69aad6e92cdb06d27e830c102c58",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-10/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-10/modal.html",
+      "bytes": 2756,
+      "sha256": "a430facec72d8e6b9026cfb28a31d439d93e052c8ffc00c65827ec235c56f86b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-10",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-10/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-10/provenance.json",
+      "bytes": 2632,
+      "sha256": "526d2ea0dad9d956e8062f6a57998edfcc2392e275e823cc9f8396918f5ec527",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-11",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-11/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-11/LICENSE_REFERENCE.txt",
+      "bytes": 743,
+      "sha256": "fb2a63ed641d59699ef35d32be8a4712ce8ec427d7dc0a8057cf1c2965349bef",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-11",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-11/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-11/asset_page.png",
+      "bytes": 400886,
+      "sha256": "db33d916fa46696753e0a5a8d896c4922e3bc38d7cfbaffe0b15bd1bdc9d0b76",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-11",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-11/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-11/page.html",
+      "bytes": 62858,
+      "sha256": "f043dab33cd49713557770bf18f2a35e840079b26671885947e3ddd1cb0c4b38",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-11",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-11/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-11/provenance.json",
+      "bytes": 2841,
+      "sha256": "20cc3852b4b383c25894d0d17972af66c09d9829bba64fb91fa2052221d3a9a3",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-12/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-12/LICENSE_REFERENCE.txt",
+      "bytes": 694,
+      "sha256": "6a40eafb3d1cdee13d842c0f9895c384a39d40653193b2632ee213d26c631fe9",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-12/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-12/asset_page.png",
+      "bytes": 200042,
+      "sha256": "c8becbc8465ec2ab431637fa822e1007d21bbaa8f2a0b4825800c7427ff9d87c",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-12/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-12/evidence.json",
+      "bytes": 429,
+      "sha256": "9abc7d2f4391d407eef778cba7d7f19a395095474ab1b49de542aa686ca3a9c0",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-12/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-12/modal.html",
+      "bytes": 2756,
+      "sha256": "4ca959921a0513184c8a3d59de70318e58ea3d6d293da88ff9ae3bee6c1c396e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-12",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-12/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-12/provenance.json",
+      "bytes": 2634,
+      "sha256": "e8cb4f46e41fdf59fdd9c7dd5c7408c71389e58c404c02db6965ad716cbb18cc",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-13",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-13/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-13/LICENSE_REFERENCE.txt",
+      "bytes": 703,
+      "sha256": "2388b45bfa87b68e5c7a10b2a5adc6acfb2e1e4120e36e376f69c3c8a70a908b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-13",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-13/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-13/asset_page.png",
+      "bytes": 196666,
+      "sha256": "2150b90c8bb4af93ad3c3865ede7fa5615a6e64565cf4a7367c4a8f039836bf1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-13",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-13/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-13/page.html",
+      "bytes": 61461,
+      "sha256": "3106f66f62ca4d7f4a7f9a62231b79b33f6dcf5f5d76d41bbcd4e689dfcc4e6d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-13",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-13/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-13/provenance.json",
+      "bytes": 2893,
+      "sha256": "fe94ba005173c275d2c17244146f842f5004ee226baf9edf9ae5ebfdc496f835",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-14/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-14/LICENSE_REFERENCE.txt",
+      "bytes": 704,
+      "sha256": "74c58e56f3d2894dc6c152375a7588b8795ed1b7d1671a8435cbcf7851712726",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-14/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-14/asset_page.png",
+      "bytes": 148563,
+      "sha256": "8e0f57a059efd053a7cae5f7284b2a33fa5e97fb3af459f163bc01609484a82c",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-14/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-14/evidence.json",
+      "bytes": 459,
+      "sha256": "d3bb61cfb9cf12d161b30d16d9c12870fc465df986429fe1f5acffff0393edfa",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-14/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-14/modal.html",
+      "bytes": 2759,
+      "sha256": "347af8dc08d91431b99ef2fcb72c7a1d0bb62b6eeda650e0a69ae78ec65719a1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-14",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-14/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-14/provenance.json",
+      "bytes": 2663,
+      "sha256": "9cb1169066acc6ad814cbece57ef4d2b590a4ca7d565a2db8168fd11c92eb0a4",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-15",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-15/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-15/LICENSE_REFERENCE.txt",
+      "bytes": 726,
+      "sha256": "e61c55b09a89ac49619de8cf9198e6b639746a617e8d61cf554e2c61ae457959",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-15",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-15/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-15/asset_page.png",
+      "bytes": 215067,
+      "sha256": "1f6afa1e0552fa694ba2fccb7e508c939f8ed86a3f953fc40fdcd720e8251330",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-15",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-15/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-15/page.html",
+      "bytes": 62053,
+      "sha256": "ae87f054e75cae13cda397a50bdb3bd83177afbaa0c2b2d66161991c1e2af082",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-15",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-15/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-15/provenance.json",
+      "bytes": 2593,
+      "sha256": "1e72b1669a377c9517ee1c7e4c050782804c39cb87758b30ebfb2687d1ac9db2",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-16/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-16/LICENSE_REFERENCE.txt",
+      "bytes": 689,
+      "sha256": "dd503e7ca45bae78f1f1189b4d04b354eb6af15f4caa5a56a4dab41b71249c20",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-16/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-16/asset_page.png",
+      "bytes": 224642,
+      "sha256": "c70f821da07f223d7526d24ddef9affea26a2dcae705b2e4b5f16180c0bbf135",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-16/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-16/evidence.json",
+      "bytes": 466,
+      "sha256": "661b54f7e7d0fac67a0e4b562de7dffd347f228d198f741e8aa7841fe73717bd",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-16/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-16/modal.html",
+      "bytes": 2759,
+      "sha256": "487be16ca4562eee3a8c89b4e4c0128dfe5de1f666878d19e954d87383c76b3a",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-16",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-16/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-16/provenance.json",
+      "bytes": 2602,
+      "sha256": "474bb22c730490ad3a938fb24150863a5ce6cbad0ab3980e1187a4932547b9ed",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-17",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-17/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-17/LICENSE_REFERENCE.txt",
+      "bytes": 724,
+      "sha256": "dd6ecea963c72a49e2da8d28945175307f91586a4045b17d82981c0e6fa1cd1b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-17",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-17/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-17/asset_page.png",
+      "bytes": 196092,
+      "sha256": "23f8b7ca464e5633de4b1fdfc1c6b3089519a932d41992b54fec44804c26d649",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-17",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-17/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-17/page.html",
+      "bytes": 60678,
+      "sha256": "1c3fd7724dc4915f71c57dde0131f08deb808f8212abf61c0f78c6931474b49f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-17",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-17/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-17/provenance.json",
+      "bytes": 2810,
+      "sha256": "0d06b01159a4dfe4f99d9118d9faf22164b5f609b86d7ec1cdad2b70812cf79d",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-18",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-18/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-18/LICENSE_REFERENCE.txt",
+      "bytes": 711,
+      "sha256": "369210f6292c5e7c5b5a2ec63527ce92b73de1158e895fc40698dbb47751f662",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-18",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-18/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-18/asset_page.png",
+      "bytes": 213284,
+      "sha256": "357b26eba2d56db48aba58c3d719aedc60d3b301f7b378b4c887b4d23adb7311",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-18",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-18/page.html",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-18/page.html",
+      "bytes": 61733,
+      "sha256": "be978f358957e9a5a72dfbe20bb29dbbdee464ffe68c23d3bf2774cb2b5ea6ce",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "SFX-18",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/SFX-18/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/SFX-18/provenance.json",
+      "bytes": 2691,
+      "sha256": "0c863064e7c28bc87c7cb1098e39d1f83294d93225cde7fe0cf3e4ce09e9f635",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-01/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-01/LICENSE_REFERENCE.txt",
+      "bytes": 703,
+      "sha256": "ff9ee4bf6449edecd9f775f0da7d4f3e13d302b1d90eb52ac57a4f8f912cda20",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-01/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-01/asset_page.png",
+      "bytes": 148865,
+      "sha256": "c5f1e40360730978fbd9c90de5b032e002a579688685ee4850b766f93b69980f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-01/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-01/evidence.json",
+      "bytes": 475,
+      "sha256": "37fb59c0c4ab3f9956711d9cf6f70fa384f917a5a79ecad664ecd95183095c65",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-01/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-01/modal.html",
+      "bytes": 2756,
+      "sha256": "8ce46a8655d7df40b1e96aa3a145b3a6bee7f687be5777473254e75387c47a32",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-01",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-01/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-01/provenance.json",
+      "bytes": 2658,
+      "sha256": "5e1601a4063766ad2ad2f6b46edc77600d9839a97e9fed096c079e4c3bff0cba",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-02/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-02/LICENSE_REFERENCE.txt",
+      "bytes": 698,
+      "sha256": "b48dd25ddfebabdf9fd3fcf9cf7ef447388edb6e04eb53866c92ce7ce9708496",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-02/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-02/asset_page.png",
+      "bytes": 152764,
+      "sha256": "82f0536ba920ae2febe8ebb0c4c2375eeb51efd997b089852fa42816ff498ff1",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-02/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-02/evidence.json",
+      "bytes": 448,
+      "sha256": "c4fe96aebca3d481aa0339441f09faee5626655ff64a4883a45fa1e049ebc33b",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-02/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-02/modal.html",
+      "bytes": 2756,
+      "sha256": "a3bb087865b3fb970be0718dd3fbcb5b98df869cce1d5d3c2d4c8da53416f783",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-02",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-02/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-02/provenance.json",
+      "bytes": 2611,
+      "sha256": "0e759929f1b6dd9a19cce3777eb1126212cb99b29d8a3277b0dc1de5d1d4b6ce",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-03/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-03/LICENSE_REFERENCE.txt",
+      "bytes": 697,
+      "sha256": "baa26e7e3e41a1275f843f2a33b716ae720b8704e493fb2e8a8ce9530374b1d6",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-03/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-03/asset_page.png",
+      "bytes": 177062,
+      "sha256": "2632dfef33485e88f73e1a3667e9115111f3160d7623795e631f875d50fd0cb7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-03/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-03/evidence.json",
+      "bytes": 479,
+      "sha256": "aee1edddf1a61e3e01dc07a80e7977eb3665fbe3f437512cb10808660e7790ad",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-03/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-03/modal.html",
+      "bytes": 2759,
+      "sha256": "01ede3c721ed4a5dd536492f1037c1f5103db9ee9bcca6c5d5912273a79beac5",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-03",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-03/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-03/provenance.json",
+      "bytes": 2660,
+      "sha256": "4390122a338cfc109f96fdbc17ab96b1e2ca7e251eb04c9c93b6274cf1eb1f77",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-04/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-04/LICENSE_REFERENCE.txt",
+      "bytes": 688,
+      "sha256": "abb4dc82224427cd20f029040aeb3648d88e33f0749be03bcd02f113a96b0f44",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-04/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-04/asset_page.png",
+      "bytes": 250752,
+      "sha256": "94b6c7d24734d01aad676426c7bda92c5df647a329018ad94cf7d1eda86552f7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-04/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-04/evidence.json",
+      "bytes": 451,
+      "sha256": "3ecf398be4491096d8e66f1392f64138bead3e0fc624580383e61287608956c8",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-04/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-04/modal.html",
+      "bytes": 2756,
+      "sha256": "f3ac7417e50ac1bd5c14a5af416a4e6cfc92e0591d374b5d24a58454d460163e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-04",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-04/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-04/provenance.json",
+      "bytes": 2625,
+      "sha256": "295de99c743ca21064aad48879aba79b2ea559703ef84c4f3359205cd7485d61",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-05/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-05/LICENSE_REFERENCE.txt",
+      "bytes": 695,
+      "sha256": "6a9bf38959f3c30a9abe84796f52461654a66cccc3d1579d60823e5749d60811",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-05/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-05/asset_page.png",
+      "bytes": 250752,
+      "sha256": "94b6c7d24734d01aad676426c7bda92c5df647a329018ad94cf7d1eda86552f7",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-05/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-05/evidence.json",
+      "bytes": 476,
+      "sha256": "1ec114b174b6ef4dbced21e8c495c8741a0e1692efd99ce3828f2d82dbb13661",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-05/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-05/modal.html",
+      "bytes": 2759,
+      "sha256": "53629ce5217fa73d3146e39c634e11e0e3c530eac9b04fe5398b6377d8720882",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-05",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-05/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-05/provenance.json",
+      "bytes": 2647,
+      "sha256": "900dbef1fd1a5bb2a0ce1360e8fb16ac447ea7ce5bda2f02c7640eda9e18addc",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-06/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-06/LICENSE_REFERENCE.txt",
+      "bytes": 691,
+      "sha256": "1fc474ba92eb3271a0d0e93732644f673ff26d6f829dd1f59295c9c20b9f614e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-06/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-06/asset_page.png",
+      "bytes": 192228,
+      "sha256": "29394e5de080643eedae19b5fc5aa9156c75ddbbc2cbb06dc163ed18df4dc322",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-06/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-06/evidence.json",
+      "bytes": 439,
+      "sha256": "bfac7544398ff24c66e13bc57585906349e1aa2ef53675d18980806f4e76a409",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-06/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-06/modal.html",
+      "bytes": 2759,
+      "sha256": "9cccaaa88e3b109356c7400a4e74c92a80b5848ff393c9f82251fd9a9d9f9d4e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-06",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-06/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-06/provenance.json",
+      "bytes": 2640,
+      "sha256": "06aac3ff4a4800462a389ed9692b104fd1bbea5f365c40824466b5c60d8c28ab",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-07/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-07/LICENSE_REFERENCE.txt",
+      "bytes": 703,
+      "sha256": "b1ca9cd9d045211d6296f721eef7217213eeb81560f53a4a69a775c5e8718243",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-07/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-07/asset_page.png",
+      "bytes": 228431,
+      "sha256": "243e36c7b0f1f3c752ab337d09ec13fe821c96db4e5c6e99c9e6725ba3189272",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-07/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-07/evidence.json",
+      "bytes": 479,
+      "sha256": "2f490638043f10fe560f4ed0103f683146c6bcadeb351262111df965c04fbade",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-07/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-07/modal.html",
+      "bytes": 2756,
+      "sha256": "989a2adc5b212653f937928e1d16d2016b5450591bedd4f88a86833033554997",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-07",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-07/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-07/provenance.json",
+      "bytes": 2832,
+      "sha256": "9db25ab037d363d9927df153f15fd6bbbd0200f0f99d2d0c7b653b32a6a522eb",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-08/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-08/LICENSE_REFERENCE.txt",
+      "bytes": 699,
+      "sha256": "de42f97f50b4f5fa59abcf919a8ff3a5ec988da8d543847999ccb4221b2d2fc0",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-08/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-08/asset_page.png",
+      "bytes": 228431,
+      "sha256": "243e36c7b0f1f3c752ab337d09ec13fe821c96db4e5c6e99c9e6725ba3189272",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-08/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-08/evidence.json",
+      "bytes": 469,
+      "sha256": "2b769427bcff404210be108737a8f84c524a705bed87e31412e299d936d9eb71",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-08/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-08/modal.html",
+      "bytes": 2756,
+      "sha256": "95c8e9aa5a70dd6d190d3ae8b4b658d7bb9609aab861e5a64b943632b5091c63",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-08",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-08/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-08/provenance.json",
+      "bytes": 2656,
+      "sha256": "8ca2799c62ba154c2abcc1cac565b9be3fdb8d1092662fe7f9a2adac1830ab9e",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-09/LICENSE_REFERENCE.txt",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-09/LICENSE_REFERENCE.txt",
+      "bytes": 701,
+      "sha256": "1181315eb8f2275283ff680b3759eda28daf8cecd81a09f2ed5ab7b0375532bd",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-09/asset_page.png",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-09/asset_page.png",
+      "bytes": 148865,
+      "sha256": "c5f1e40360730978fbd9c90de5b032e002a579688685ee4850b766f93b69980f",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-09/evidence.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-09/evidence.json",
+      "bytes": 456,
+      "sha256": "12bee444598e60376d7774703d84feda6c3b5ba5ae7ac7d6d0ab88e422684432",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-09/modal.html",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-09/modal.html",
+      "bytes": 2756,
+      "sha256": "16ef010a608edc4374e6401719f9e09d7f6d44861118656ead7ec4994c663cb3",
+      "verified_match": true
+    },
+    {
+      "kind": "license_evidence_file",
+      "asset_id": "TRN-09",
+      "from": "cartoon-short-kit/public/audio-library/licenses/evidence/TRN-09/provenance.json",
+      "to": "docs/audio-library-governance/licenses/evidence/TRN-09/provenance.json",
+      "bytes": 2618,
+      "sha256": "86e06b409c4bddf6f976aed1fe068a2846b81ed4e87e892cc9d11dc88bab5a1c",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/bigsoundbank_licenses.html",
+      "to": "docs/audio-library-governance/licenses/official/bigsoundbank_licenses.html",
+      "bytes": 45722,
+      "sha256": "be419790b26a7af4527cf298bd258d180c99300944c50c2753b2c69a36087459",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/bigsoundbank_licenses.png",
+      "to": "docs/audio-library-governance/licenses/official/bigsoundbank_licenses.png",
+      "bytes": 200923,
+      "sha256": "d6a8b9d1bb0dc28fdb7053413bbef6e6e6cb8a63dc6c86e852fc2f2ba0092a58",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/bigsoundbank_licenses.txt",
+      "to": "docs/audio-library-governance/licenses/official/bigsoundbank_licenses.txt",
+      "bytes": 5937,
+      "sha256": "afedd7c1085d888e037589c15f84f7d1d0fa1a398c6a37da9829bc84fa67ff47",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/cc0_1_0_deed.html",
+      "to": "docs/audio-library-governance/licenses/official/cc0_1_0_deed.html",
+      "bytes": 31006,
+      "sha256": "377a0571c14fea4b79e2f483897f7ebc7811c8274f0ac5c5687fb4aae3dba291",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/cc0_1_0_deed.png",
+      "to": "docs/audio-library-governance/licenses/official/cc0_1_0_deed.png",
+      "bytes": 112328,
+      "sha256": "2eb0374ac24f5da53d040922a63d2cf67cedea10592e0954745b8c9e1e05cb5e",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/cc0_1_0_deed.txt",
+      "to": "docs/audio-library-governance/licenses/official/cc0_1_0_deed.txt",
+      "bytes": 4959,
+      "sha256": "ae3142ed82cdecf62c0b6b3e80feea326658bf03bf63b375098944c1f9847b96",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/freesound_faq.html",
+      "to": "docs/audio-library-governance/licenses/official/freesound_faq.html",
+      "bytes": 71082,
+      "sha256": "5009c935b747a9387ebe4fbd84d628a9db3152b3471b9c165d00a84ebc7ac011",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/freesound_faq.png",
+      "to": "docs/audio-library-governance/licenses/official/freesound_faq.png",
+      "bytes": 115200,
+      "sha256": "d48527adbc633ca94fb2ea8c541e0c0f8c47a182a2f5c72f8b8908cfb0ceb011",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/freesound_faq.txt",
+      "to": "docs/audio-library-governance/licenses/official/freesound_faq.txt",
+      "bytes": 41574,
+      "sha256": "b34b08459378e084243695e6bebcea91da296ae10e7c1d64e144f21f2c31e557",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/license_snapshots_index.json",
+      "to": "docs/audio-library-governance/licenses/official/license_snapshots_index.json",
+      "bytes": 2758,
+      "sha256": "016aacb919bde685ffc13bfd483ef8508481956d09838265fb1936c6f129e683",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_license.html",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_license.html",
+      "bytes": 62982,
+      "sha256": "8cd2f7de7ee37b6de6fc2ce4dd02856753bc09a21fb9f4c8c97073b2053088fc",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_license.png",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_license.png",
+      "bytes": 543613,
+      "sha256": "cfd998b1201a31a00e1c93afc35bb8b2b587f0b6d9e92608dd0ea07e30a16aea",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_license.txt",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_license.txt",
+      "bytes": 4505,
+      "sha256": "21edf0235f36c0c92ab3fb2ce1b722cee0e07a502100706d2ee98cc8b0c3cb8c",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_music_free_license.html",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_music_free_license.html",
+      "bytes": 2268,
+      "sha256": "723e4bd4673eeb125480d8d44c11eb591a0391332838485783c9e9928d487177",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_music_free_license.png",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_music_free_license.png",
+      "bytes": 36423,
+      "sha256": "433c40229bbda16e903a09d5bdb0d3516704223c17eeded95b68f2c14ca00e4f",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_music_free_license.txt",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_music_free_license.txt",
+      "bytes": 1151,
+      "sha256": "8d945102a67f66799ed0c4bdf5a0bcde9136b54fb52e502cf3c08afc466a4315",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_sfx_free_license.html",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_sfx_free_license.html",
+      "bytes": 2221,
+      "sha256": "c156b9d3bd207b3797c6b870dbeed234e06ce945b34d4deca0f13ed282b53546",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_sfx_free_license.png",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_sfx_free_license.png",
+      "bytes": 39691,
+      "sha256": "b1acd6bfc3b97b1be9157841f81f888c12090014b13078c34805d9fcbb9505fc",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_sfx_free_license.txt",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_sfx_free_license.txt",
+      "bytes": 1366,
+      "sha256": "2b8d2b0dcd2f9c09fc7a0ad3b245ee3dc69e79d50b626e6347a79820ca63a26b",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_terms.html",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_terms.html",
+      "bytes": 80897,
+      "sha256": "9fac4ab476e363ab7ef43e5862615b941a234f4cded5883dc4c5588ee2cf2c6f",
+      "verified_match": true
+    },
+    {
+      "kind": "official_license_snapshot",
+      "asset_id": null,
+      "from": "cartoon-short-kit/public/audio-library/licenses/official/mixkit_terms.txt",
+      "to": "docs/audio-library-governance/licenses/official/mixkit_terms.txt",
+      "bytes": 19075,
+      "sha256": "1c6a7d9aecff5c90fca3853e49dd5d2770673be35e616bc79d7ec2d878150de5",
+      "verified_match": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Isolated Python runtime requirements for Gemini TTS infrastructure (PHASE 3)
+# Install into .venv-tts via scripts/setup-tts-venv.ps1 (do NOT modify global Python or .venv-rea)
+google-genai>=2.25.0
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+tzdata>=2024.1
+numpy>=1.26.0
+faster-whisper>=1.1.0
+pytest>=8.0.0
