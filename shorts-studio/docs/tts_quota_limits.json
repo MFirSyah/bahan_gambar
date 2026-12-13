@@ -1,0 +1,38 @@
+{
+  "$schema_note": "Non-secret project quota configuration for Gemini Developer API (AI Studio). Do NOT put API keys here. Values updated in Phase 3B.1 from user-verified Google AI Studio Rate Limits dashboard (https://aistudio.google.com/rate-limit). Configuration readiness does NOT authorize calling live API without explicit user approval.",
+  "schema_version": "1.0.0",
+  "project_id": "default_ai_studio_project",
+  "billing_tier": "free_tier_only",
+  "timezone": "America/Los_Angeles",
+  "rpd_reset_rule": "midnight_pacific_time",
+  "tpm_basis": "input_tokens_per_minute",
+  "ledger_path": "production/.tts-cache/.tts-quota-log.json",
+  "models": {
+    "gemini-3.8-flash-tts": {
+      "project_id": "default_ai_studio_project",
+      "enabled": true,
+      "role": "primary",
+      "verified_from_dashboard": true,
+      "verified_at": "2026-12-06T14:27:36Z",
+      "rpm": 3,
+      "tpm": 10000,
+      "rpd": 10,
+      "reserve_rpd_for_retakes": 1,
+      "min_request_spacing_seconds": 22,
+      "notes": "Verified by user from https://aistudio.google.com/rate-limit (Phase 3B.1). Separate bucket from Flash-Lite. Usable normal requests = 9 (1 reserved for retake). Readiness != live execution permission."
+    },
+    "gemini-3.8-flash-lite-tts": {
+      "project_id": "default_ai_studio_project",
+      "enabled": false,
+      "role": "optional_explicit_only",
+      "verified_from_dashboard": true,
+      "verified_at": "2026-12-06T14:27:36Z",
+      "rpm": 3,
+      "tpm": 10000,
+      "rpd": 10,
+      "reserve_rpd_for_retakes": 1,
+      "min_request_spacing_seconds": 22,
+      "notes": "Verified by user from https://aistudio.google.com/rate-limit (Phase 3B.1). Separate quota bucket from gemini-3.8-flash-tts; DO NOT merge pools. Remains DISABLED by default — never auto-fallback from Flash to Flash-Lite without explicit opt-in and audition approval."
+    }
+  }
+}

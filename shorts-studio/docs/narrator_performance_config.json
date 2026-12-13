@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0.0",
+  "status": "draft_pending_user_review",
+  "phase": "PHASE 3D",
+  "created_at_utc": "2026-12-06T16:08:00Z",
+  "does_not_overwrite": [
+    "docs/NARRATOR_VOICE_BIBLE.md",
+    "docs/narrator_voice_config.json"
+  ],
+  "narrator_identity": {
+    "narrator_id": "narrator_main",
+    "provider": "google_gemini_developer_api",
+    "model": "gemini-3.8-flash-tts",
+    "api_version": "v1beta",
+    "voice": "Charon",
+    "voice_approval_status": "PENDING_USER_AUDIO_EVALUATION",
+    "narration_mode": "single_narrator",
+    "default_pov": "third_person",
+    "language": "id-ID",
+    "target_persona": "Cinematic Mystery Narrator",
+    "baseline_observation_aud01": {
+      "source_file": "production/.tts-cache/live-test-01/aud01_raw.wav",
+      "source_sha256": "a947aaea05fa881a99c4dd9413cf5bc11fdd5b67b0ed9d108a8c29472de63969",
+      "duration_seconds": 17.73,
+      "spoken_word_count": 26,
+      "overall_rate_wps": 1.47,
+      "active_articulation_rate_wps": 2.16,
+      "total_silence_seconds": 5.669,
+      "silence_share_percent": 32.0,
+      "integrated_lufs": -22.1,
+      "lra_lu": 4.9,
+      "true_peak_dbtp": -4.8,
+      "baseline_style_used": "calm, curious, measured, slightly eerie third-person Indonesian storyteller"
+    }
+  },
+  "core_rules": {
+    "preserve_voice_identity": true,
+    "forbid_post_tts_time_stretch_or_pitch_shift": true,
+    "forbid_constant_high_intensity": true,
+    "forbid_constant_whispering": true,
+    "forbid_stage_directions_in_spoken_text": true,
+    "intensity_is_performance_not_volume": true,
+    "pace_is_delivery_not_digital_speedup": true,
+    "require_all_seven_beats_in_every_story": false
+  },
+  "vocal_intensity_scale": {
+    "1": { "label": "Very restrained", "description": "Still, cold, reflective, minimal dramatic push" },
+    "2": { "label": "Calm", "description": "Controlled, grounded, warm/serious storytelling baseline" },
+    "3": { "label": "Focused", "description": "Assertive, engaged curiosity or subtle controlled pressure" },
+    "4": { "label": "Intense", "description": "Urgent or heightened tension; use selectively for escalation/discovery" },
+    "5": { "label": "Dramatic peak", "description": "Brief peak emphasis only (max 1-2 short segments per Short)" }
+  },
+  "pace_labels": ["slow", "measured", "steady", "brisk", "urgent"],
+  "emotional_performance_map": {
+    "hook": {
+      "display_name": "Hook — Intriguing and Assertive",
+      "narrative_goal": "Capture attention immediately, spark a question, invite continued listening",
+      "recommended_intensity_range": [3, 4],
+      "default_intensity": 3,
+      "recommended_paces": ["steady", "brisk"],
+      "default_pace": "steady",
+      "candidate_tts_style_untested": "intriguing, assertive, clear third-person Indonesian storyteller, steady engaging pace, subtle mystery",
+      "avoid": ["shouting", "rushing_words", "dramatizing_every_word"]
+    },
+    "mystery_investigation": {
+      "display_name": "Mystery / Investigation — Controlled Curiosity",
+      "narrative_goal": "Guide viewer through clues, plant unusual details, establish credibility",
+      "recommended_intensity_range": [2, 3],
+      "default_intensity": 2,
+      "recommended_paces": ["steady", "measured"],
+      "default_pace": "steady",
+      "candidate_tts_style_untested": "calm, curious, observant third-person Indonesian storyteller, steady clear documentary cadence, subtle intrigue",
+      "avoid": ["monotone_newsread", "overly_sleepy_pauses"]
+    },
+    "unease_foreboding": {
+      "display_name": "Unease / Foreboding — Restrained Tension",
+      "narrative_goal": "Signal that something is wrong and cultivate quiet dread",
+      "recommended_intensity_range": [2, 3],
+      "default_intensity": 3,
+      "recommended_paces": ["measured", "slow"],
+      "default_pace": "measured",
+      "candidate_tts_style_untested": "restrained, tense, slightly eerie third-person Indonesian storyteller, measured pace, subtle foreboding",
+      "avoid": ["whispering_every_sentence", "cartoon_ghost_voice"]
+    },
+    "escalation": {
+      "display_name": "Escalation — Increasing Pressure",
+      "narrative_goal": "Heighten perceived danger or urgency and break mid-story monotony",
+      "recommended_intensity_range": [3, 4],
+      "default_intensity": 4,
+      "recommended_paces": ["brisk", "urgent"],
+      "default_pace": "brisk",
+      "candidate_tts_style_untested": "focused, mounting tension, slightly urgent third-person Indonesian storyteller, crisp articulation, controlled energy",
+      "avoid": ["panic_screaming", "slurred_consonants", "trailer_voice_bombast"]
+    },
+    "shock_discovery": {
+      "display_name": "Shock / Discovery — Sudden Emphasis",
+      "narrative_goal": "Highlight an unexpected contradiction, clue, or sudden event naturally",
+      "recommended_intensity_range": [4, 5],
+      "default_intensity": 4,
+      "recommended_paces": ["steady", "brisk", "measured"],
+      "default_pace": "measured",
+      "candidate_tts_style_untested": "serious, sudden firm emphasis, tense third-person Indonesian storyteller, grounded reaction without shouting",
+      "avoid": ["theatrical_overacting", "forced_gasp_cliche"]
+    },
+    "final_reveal": {
+      "display_name": "Final Reveal — Quiet but Ominous",
+      "narrative_goal": "Land the core twist or haunting fact with lingering impact",
+      "recommended_intensity_range": [2, 3],
+      "default_intensity": 2,
+      "recommended_paces": ["measured", "slow"],
+      "default_pace": "measured",
+      "candidate_tts_style_untested": "quiet, ominous, controlled third-person Indonesian storyteller, clear deliberate weight on key words",
+      "avoid": ["rushing_final_sentence", "swallowing_word_endings"]
+    },
+    "resolution": {
+      "display_name": "Resolution — Lingering Unease",
+      "narrative_goal": "Give viewer room to absorb the ending and preserve atmosphere after speech stops",
+      "recommended_intensity_range": [1, 2],
+      "default_intensity": 2,
+      "recommended_paces": ["slow", "measured"],
+      "default_pace": "measured",
+      "candidate_tts_style_untested": "calm, somber, restrained third-person Indonesian storyteller, natural lingering weight",
+      "avoid": ["melodrama", "cheerful_generic_cta"]
+    }
+  },
+  "segment_annotation_required_fields": [
+    "segment_id",
+    "story_beat",
+    "text_start",
+    "text_end",
+    "emotional_intent",
+    "vocal_intensity",
+    "pace",
+    "emphasis_words",
+    "pause_before_ms",
+    "pause_after_ms",
+    "delivery_instruction",
+    "suggested_tts_style",
+    "confidence",
+    "manual_review_required"
+  ],
+  "tts_compatibility": {
+    "live_verified_wire_features": [
+      "annotations[type=speech_metadata].style (single-block tested in Phase 3B.2)",
+      "inline tag <short pause> (tested in Phase 3B.2; produced 1.427 s silence)",
+      "single-speaker generation_config.speech_config=[{voice:'Charon'}]",
+      "response_format={type:'audio', mime_type:'audio/wav'} (24 kHz mono 16-bit PCM with C2PA chunk)"
+    ],
+    "implemented_in_code_pending_live_test": [
+      "multi-block input[0].content[] via TTSRequest.blocks (SpeechBlock per beat in 1 request)",
+      "21 additional KNOWN_INLINE_VOCAL_TAGS in tts/config.py (use selectively; <whisper> may reduce aligner confidence)",
+      "higher-energy / brisker Indonesian style descriptors in speech_metadata.style"
+    ],
+    "unsupported_or_blocked_features": [
+      "bracketed/parenthetical stage directions in spoken text (blocked by strict_transcript_guard)",
+      "prefix commands such as 'Say this:' or 'Bacakan dengan gaya:' (blocked by strict_transcript_guard)",
+      "SSML tags (<break time='...ms'/>, <prosody rate='...'>)",
+      "exact wire-level pause_before_ms / pause_after_ms timing control",
+      "undocumented wire keys: delivery, language, language_code, bit_rate (blocked by validate_wire_contract)",
+      "native WordInfo word timestamps from TTS API response (confirmed absent in Phase 3B.2)"
+    ],
+    "cache_key_sensitive_fields": [
+      "schema_version",
+      "provider",
+      "api_version",
+      "model",
+      "narration_mode",
+      "voice",
+      "language",
+      "transcript",
+      "speech_style",
+      "inline_vocal_tags",
+      "output_format",
+      "blocks[].block_id",
+      "blocks[].text",
+      "blocks[].style",
+      "blocks[].inline_vocal_tags"
+    ]
+  },
+  "example_annotation_aud01_non_production": {
+    "source_script_id": "AUD-01",
+    "note": "Illustrative example derived from existing audition script AUD-01 (NOT an approved production script; NOT executed via live API).",
+    "reference_transcript": "Setiap tengah malam, lampu lantai tiga gedung tua itu selalu menyala sendiri. <short pause> Padahal listriknya sudah diputus total lima tahun lalu. Tidak ada yang tahu siapa pelakunya.",
+    "transcript_length_chars": 184,
+    "segments": [
+      {
+        "segment_id": "SEG-01",
+        "story_beat": "hook",
+        "text_start": 0,
+        "text_end": 77,
+        "emotional_intent": "Assertive nocturnal curiosity establishing an uncanny recurring observation",
+        "vocal_intensity": 3,
+        "pace": "steady",
+        "emphasis_words": ["tengah malam", "lantai tiga", "sendiri"],
+        "pause_before_ms": 0,
+        "pause_after_ms": 900,
+        "delivery_instruction": "Open crisply without sounding drowsy; slight comma lift after 'malam,', settle firmly on 'sendiri.' then hold before the contradiction.",
+        "suggested_tts_style": "intriguing, assertive, clear third-person Indonesian storyteller, steady engaging pace, subtle mystery",
+        "confidence": 0.92,
+        "manual_review_required": false
+      },
+      {
+        "segment_id": "SEG-02",
+        "story_beat": "shock_discovery",
+        "text_start": 92,
+        "text_end": 147,
+        "emotional_intent": "Grounded contradiction raising immediate unease after the opening premise",
+        "vocal_intensity": 4,
+        "pace": "measured",
+        "emphasis_words": ["Padahal", "diputus total", "lima tahun"],
+        "pause_before_ms": 900,
+        "pause_after_ms": 750,
+        "delivery_instruction": "Hit 'Padahal' cleanly with a brief beat after it; deliver 'diputus total lima tahun lalu' with calm factual weight—never shout.",
+        "suggested_tts_style": "serious, slightly tense third-person Indonesian storyteller, deliberate emphasis on the contradiction, no shouting",
+        "confidence": 0.88,
+        "manual_review_required": true
+      },
+      {
+        "segment_id": "SEG-03",
+        "story_beat": "final_reveal",
+        "text_start": 148,
+        "text_end": 184,
+        "emotional_intent": "Quiet, cold lingering uncertainty at close",
+        "vocal_intensity": 2,
+        "pace": "measured",
+        "emphasis_words": ["Tidak ada", "pelakunya"],
+        "pause_before_ms": 750,
+        "pause_after_ms": 450,
+        "delivery_instruction": "Pull energy down into calm, ominous stillness; keep final syllable of 'pelakunya.' crisp and supported, letting silence trail.",
+        "suggested_tts_style": "quiet, ominous, restrained third-person Indonesian storyteller, measured weight on the final words",
+        "confidence": 0.94,
+        "manual_review_required": true
+      }
+    ]
+  },
+  "planned_tts_experiments_not_executed": [
+    {
+      "test_id": "PERF-T01",
+      "executed": false,
+      "estimated_rpd_cost": 1,
+      "mode": "single_block",
+      "script": "AUD-01",
+      "goal": "Test slightly brisker, more assertive hook style vs 17.73 s AUD-01 baseline"
+    },
+    {
+      "test_id": "PERF-T02",
+      "executed": false,
+      "estimated_rpd_cost": 1,
+      "mode": "multi_block_single_request",
+      "script": "AUD-01 (SEG-01..03)",
+      "goal": "Verify live server acceptance and vocal continuity of 3 styled SpeechBlocks in 1 API request"
+    },
+    {
+      "test_id": "PERF-T03",
+      "executed": false,
+      "estimated_rpd_cost": 1,
+      "mode": "multi_block_single_request",
+      "script": "AUD-02 + AUD-03 + AUD-04",
+      "goal": "Audit numbers, timestamps, acronyms (WIB/CCTV/KTP) and selective inline vocal tags"
+    },
+    {
+      "test_id": "PERF-T04",
+      "executed": false,
+      "estimated_rpd_cost": 1,
+      "mode": "multi_block_single_request_optional",
+      "script": "escalation_pair",
+      "goal": "Compare restrained tension vs urgent controlled escalation without trailer bombast"
+    }
+  ]
+}

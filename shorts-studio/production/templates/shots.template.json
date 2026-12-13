@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "content_id": "example_short_001",
+  "fps": 30,
+  "rounding_policy": "Math.round(seconds * fps)",
+  "width": 1080,
+  "height": 1920,
+  "duration_seconds": 0,
+  "duration_frames": 0,
+  "shots": [
+    {
+      "shot_id": "S01",
+      "label": "Hook Establishing",
+      "start_time": 0.0,
+      "end_time": 3.2,
+      "start_frame": 0,
+      "end_frame": 96,
+      "visual_offset_frames": 0,
+      "transition_in": "hard_open",
+      "lighting_preset": "night_fog",
+      "dof_enabled": false,
+      "camera_move": "slow_dolly_push",
+      "intentional_edge_clipping": false,
+      "subtitle_position_override": null,
+      "notes": ""
+    }
+  ]
+}

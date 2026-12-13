@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Antigravity 3D Shorts Studio Content Registry",
+  "type": "object",
+  "required": ["schema_version", "studio", "channel_umbrella", "allowed_niches", "allowed_story_types", "allowed_statuses", "items"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "studio": { "type": "string" },
+    "channel_umbrella": { "type": "string" },
+    "updated_at": { "type": ["string", "null"], "format": "date-time" },
+    "allowed_niches": { "type": "array", "items": { "type": "string" } },
+    "allowed_story_types": { "type": "array", "items": { "type": "string" } },
+    "allowed_statuses": { "type": "array", "items": { "type": "string" } },
+    "series": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["series_id", "title", "niche", "story_type", "total_parts"],
+        "properties": {
+          "series_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$" },
+          "title": { "type": "string", "minLength": 1 },
+          "logline": { "type": "string" },
+          "niche": {
+            "type": "string",
+            "enum": [
+              "Forgotten History",
+              "History Revisited",
+              "Horor & Misteri Psikologis",
+              "Urban Legend & Folklore",
+              "Kisah Nyata Misterius"
+            ]
+          },
+          "story_type": {
+            "type": "string",
+            "enum": ["forgotten_history", "history_revisited", "fiction", "folklore", "true_story"]
+          },
+          "total_parts": { "type": "integer", "minimum": 1, "maximum": 9 },
+          "episode_ids": { "type": "array", "items": { "type": "string" } },
+          "batch_id": { "type": ["string", "null"] },
+          "created_at": { "type": "string" }
+        }
+      }
+    },
+    "daily_sessions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["session_id", "date", "niche", "requested_count"],
+        "properties": {
+          "session_id": { "type": "string" },
+          "date": { "type": "string" },
+          "niche": {
+            "type": "string",
+            "enum": [
+              "Forgotten History",
+              "History Revisited",
+              "Horor & Misteri Psikologis",
+              "Urban Legend & Folklore",
+              "Kisah Nyata Misterius"
+            ]
+          },
+          "requested_count": { "type": ["integer", "null"], "minimum": 1, "maximum": 9 },
+          "batch_type": { "type": ["string", "null"], "enum": ["standalone", "multipart", null] },
+          "batch_id": { "type": ["string", "null"] },
+          "series_id": { "type": ["string", "null"] },
+          "current_index": { "type": "integer", "minimum": 1, "maximum": 9 },
+          "session_status": {
+            "type": "string",
+            "enum": ["in_progress", "completed", "paused_quota", "aborted", "failed"]
+          },
+          "approved_ids": { "type": "array", "items": { "type": "string" } },
+          "rejected_ids": { "type": "array", "items": { "type": "string" } },
+          "completed_ids": { "type": "array", "items": { "type": "string" } },
+          "pending_ids": { "type": "array", "items": { "type": "string" } },
+          "tts_requests_by_model": { "type": "object" },
+          "cache_hits": { "type": "integer", "minimum": 0 },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["content_id", "title", "premise", "niche", "hook", "story_type", "date_proposed", "status"],
+        "properties": {
+          "content_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$" },
+          "episode_id": { "type": ["string", "null"], "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$" },
+          "batch_id": { "type": ["string", "null"] },
+          "composition_id": { "type": ["string", "null"] },
+          "title": { "type": "string", "minLength": 1 },
+          "premise": { "type": "string", "minLength": 1 },
+          "niche": {
+            "type": "string",
+            "enum": [
+              "Forgotten History",
+              "History Revisited",
+              "Horor & Misteri Psikologis",
+              "Urban Legend & Folklore",
+              "Kisah Nyata Misterius"
+            ]
+          },
+          "hook": { "type": "string", "minLength": 1 },
+          "conflict_or_question": { "type": "string" },
+          "twist_or_payoff": { "type": "string" },
+          "cliffhanger_hook": { "type": "string" },
+          "target_duration_s": { "type": ["number", "null"], "minimum": 10, "maximum": 90 },
+          "story_type": {
+            "type": "string",
+            "enum": ["forgotten_history", "history_revisited", "fiction", "folklore", "true_story"]
+          },
+          "series_id": { "type": ["string", "null"], "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$" },
+          "part_number": { "type": ["integer", "null"], "minimum": 1, "maximum": 9 },
+          "total_parts": { "type": ["integer", "null"], "minimum": 1, "maximum": 9 },
+          "previous_part_id": { "type": ["string", "null"] },
+          "next_part_id": { "type": ["string", "null"] },
+          "date_proposed": { "type": "string" },
+          "date_approved": { "type": ["string", "null"] },
+          "status": {
+            "type": "string",
+            "enum": [
+              "proposed",
+              "rejected",
+              "approved",
+              "scripted",
+              "tts_complete",
+              "preview",
+              "rendered",
+              "published",
+              "blocked",
+              "pending_quota"
+            ]
+          },
+          "story_status": {
+            "type": ["string", "null"],
+            "enum": ["proposed", "approved", "rejected", "scripted", "locked", null]
+          },
+          "production_status": {
+            "type": ["string", "null"],
+            "enum": [
+              "PLANNED",
+              "BUILDING",
+              "BUILT",
+              "VALIDATED",
+              "QUEUED",
+              "RENDERING",
+              "RENDERED",
+              "QA_PASSED",
+              "BUILD_FAILED",
+              "VALIDATION_FAILED",
+              "RENDER_FAILED",
+              "QA_FAILED",
+              "PENDING_QUOTA",
+              "BLOCKED",
+              null
+            ]
+          },
+          "rejection_reason": { "type": ["string", "null"] },
+          "source_references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label"],
+              "properties": {
+                "label": { "type": "string" },
+                "url": { "type": "string" },
+                "verified_note": { "type": "string" }
+              }
+            }
+          },
+          "output_path": { "type": ["string", "null"] },
+          "subtitle_preset": { "type": ["string", "null"] },
+          "keywords": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

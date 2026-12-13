@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canonical Single-Narrator Voice Direction Schema (v2.0.0)",
+  "description": "Unified schema combining template v1 blocks[], EP001 performance_segments[], and narrator_performance_config.json segment annotations.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "content_id",
+    "narrator_id",
+    "narration_mode",
+    "default_pov",
+    "model_id",
+    "voice_id",
+    "language",
+    "api_version",
+    "wire_dispatch_mode",
+    "speech_metadata_style",
+    "tts_transcript",
+    "reference_transcript_clean",
+    "segments"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^2\\.\\d+\\.\\d+$" },
+    "content_id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string" },
+    "niche": {
+      "type": "string",
+      "enum": [
+        "Horor & Misteri Psikologis",
+        "Urban Legend & Folklore",
+        "Kisah Nyata Misterius"
+      ]
+    },
+    "story_type": { "type": "string", "enum": ["fiction", "folklore", "true_story"] },
+    "language": { "type": "string", "default": "id-ID" },
+    "narrator_id": { "type": "string", "default": "narrator_main" },
+    "narration_mode": { "type": "string", "const": "single_narrator" },
+    "default_pov": { "type": "string", "default": "third_person" },
+    "allow_character_multi_speaker_voices": { "type": "boolean", "const": false },
+    "provider": { "type": "string", "default": "google_gemini_developer_api" },
+    "api_version": { "type": "string", "const": "v1beta" },
+    "model_id": {
+      "type": "string",
+      "enum": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+    },
+    "voice_id": { "type": "string", "minLength": 1 },
+    "voice_profile": { "type": "string" },
+    "sample_rate_hz": { "type": "integer", "enum": [24000, 16000, 8000] },
+    "wire_dispatch_mode": {
+      "type": "string",
+      "enum": ["single_block_single_request", "multi_block_single_request"],
+      "description": "single_block_single_request is live-verified; multi_block_single_request is implemented in code pending live server verification."
+    },
+    "multi_block_live_verified": { "type": "boolean", "const": false },
+    "speech_metadata_style": { "type": "string" },
+    "tts_transcript": { "type": "string" },
+    "reference_transcript_clean": { "type": "string" },
+    "inline_vocal_tags_used": { "type": "array", "items": { "type": "string" } },
+    "status": { "type": "string" },
+    "notes": { "type": "string" },
+    "segments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "segment_id",
+          "story_beat",
+          "spoken_text",
+          "text_start",
+          "text_end",
+          "emotional_intent",
+          "vocal_intensity",
+          "pace",
+          "emphasis_words",
+          "pause_before_ms",
+          "pause_after_ms",
+          "delivery_instruction",
+          "suggested_tts_style",
+          "confidence",
+          "manual_review_required"
+        ],
+        "properties": {
+          "segment_id": { "type": "string", "minLength": 1 },
+          "story_beat": {
+            "type": "string",
+            "enum": [
+              "hook",
+              "mystery_investigation",
+              "unease_foreboding",
+              "escalation",
+              "shock_discovery",
+              "final_reveal",
+              "resolution",
+              "exposition",
+              "cliffhanger"
+            ]
+          },
+          "label": { "type": "string" },
+          "spoken_text": { "type": "string" },
+          "text_start": { "type": "integer", "minimum": 0 },
+          "text_end": { "type": "integer", "minimum": 0 },
+          "emotional_intent": { "type": "string" },
+          "vocal_intensity": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "pace": {
+            "type": "string",
+            "enum": ["slow", "measured", "steady", "brisk", "urgent"]
+          },
+          "subtitle_delivery": {
+            "type": "string",
+            "enum": [
+              "conversational",
+              "whispering",
+              "restrained",
+              "urgent",
+              "emphatic",
+              "calm",
+              "documentary"
+            ]
+          },
+          "emphasis_words": { "type": "array", "items": { "type": "string" } },
+          "pause_before_ms": { "type": "integer", "minimum": 0 },
+          "pause_after_ms": { "type": "integer", "minimum": 0 },
+          "delivery_instruction": { "type": "string" },
+          "suggested_tts_style": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "manual_review_required": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

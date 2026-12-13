@@ -1,0 +1,79 @@
+{
+  "$schema": "../audio-library/manifests/audio_requirement.schema.json",
+  "schema_version": "1.0.0",
+  "project_id": "example_short_001",
+  "audio_direction": "Voice B — Cinematic Mystery Narrator",
+  "narrator_voice": "Charon",
+  "niche": "Horor & Misteri Psikologis",
+  "generated_at_utc": "2026-12-06T00:00:00Z",
+  "target_new_assets_guideline": 10,
+  "target_guideline_disclaimer": "Operational efficiency guideline only (~10 new assets/project). NOT a license limit and NOT a legal safety guarantee. Prioritize reusing approved assets first.",
+  "summary": {
+    "scenes_analyzed": 2,
+    "total_requirements": 2,
+    "fulfilled_by_approved_library": 0,
+    "needs_manual_acquisition": 1,
+    "silence_cues": 1,
+    "exceeds_guideline_target": false,
+    "reused_asset_ids": [],
+    "guideline_warning": null
+  },
+  "requirements": [
+    {
+      "requirement_id": "REQ-001",
+      "project_id": "example_short_001",
+      "scene_id": "SCENE-001",
+      "emotional_beat": "mystery",
+      "audio_role": "SFX",
+      "description": "Langkah kaki perlahan di lorong bangunan kosong",
+      "narrative_reason": "Membangun ketegangan saat narator menjelaskan koridor gelap.",
+      "mood": ["ominous"],
+      "intensity": "medium",
+      "atmosphere": ["abandoned_building"],
+      "cinematic_function": ["tension_building"],
+      "scene_context": ["footsteps_in_dark_hallway"],
+      "estimated_duration_seconds": 3.5,
+      "timing": { "start_ms": 4200, "end_ms": 7700 },
+      "priority": "high",
+      "selected_asset_id": null,
+      "candidate_asset_ids": [],
+      "fulfillment_status": "needs_manual_acquisition",
+      "manual_search_suggestions": {
+        "recommended_sources": [
+          {
+            "source": "Sonniss",
+            "priority": "primary",
+            "official_url": "https://gdc.sonniss.com/",
+            "license_url": "https://sonniss.com/gdc-bundle-license/",
+            "note": "Manual browser download only; save license version matching download date."
+          }
+        ],
+        "search_keywords": ["footsteps hallway corridor empty abandoned"],
+        "inbox_drop_folders": ["production/audio-library/inbox/sonniss/"],
+        "reminder": "Unduh manual lewat browser resmi, taruh di inbox/, lalu impor via `python -m audio_library import`."
+      }
+    },
+    {
+      "requirement_id": "REQ-002",
+      "project_id": "example_short_001",
+      "scene_id": "SCENE-002",
+      "emotional_beat": "reveal_payoff",
+      "audio_role": "SILENCE",
+      "description": "Audio drop / keheningan singkat tepat sebelum kalimat reveal (narasi Charon TIDAK dimatikan).",
+      "narrative_reason": "Memberi ruang antisipasi sebelum fakta kunci terungkap.",
+      "affected_layers": ["bgm", "ambience", "sfx"],
+      "mood": ["ominous", "eerie"],
+      "intensity": "low",
+      "atmosphere": ["abandoned_building"],
+      "cinematic_function": ["reveal_support", "strategic_silence"],
+      "scene_context": [],
+      "estimated_duration_seconds": 1.1,
+      "timing": { "start_ms": 18400, "end_ms": 19500 },
+      "priority": "high",
+      "selected_asset_id": null,
+      "candidate_asset_ids": [],
+      "fulfillment_status": "intentional_silence",
+      "manual_search_suggestions": null
+    }
+  ]
+}

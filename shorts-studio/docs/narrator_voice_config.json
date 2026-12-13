@@ -1,0 +1,119 @@
+{
+  "$schema_note": "Template configuration only (PHASE 1). No TTS API call has been performed. Verify official model names, voice IDs, and Free Tier rate limits before setting status to 'approved'.",
+  "schema_version": "1.0.0",
+  "status": "template_pending_verification_and_audition",
+  "narrator_id": "narrator_main",
+  "narration_mode": "single_narrator",
+  "default_pov": "third_person",
+  "allow_character_multi_speaker_voices": false,
+  "provider": {
+    "name": "google_gemini_developer_api",
+    "platform": "Google AI Studio",
+    "billing_tier": "free_tier_only",
+    "allow_auto_switch_to_vertex_or_paid": false,
+    "api_key_env_var": "GEMINI_API_KEY",
+    "api_version": "v1beta",
+    "endpoint_verified": false,
+    "endpoint_notes": "Gemini 3.8 TTS docs require v1beta (http_options={'api_version':'v1beta'}), response_modalities=['AUDIO'], verbatim Part.text, and turn-level style in Part.speech_metadata.style. Still pending live authorized verification."
+  },
+  "models": {
+    "primary": {
+      "model_id": "gemini-3.8-flash-tts",
+      "verification_status": "PENDING_OFFICIAL_VERIFICATION",
+      "reported_free_tier_quota_unverified": {
+        "rpm": 3,
+        "tpm": 10000,
+        "rpd": 10,
+        "notes": "Historical user-reported dashboard numbers; MUST re-read project Rate Limits page before production."
+      },
+      "recommended_min_request_spacing_seconds": 22
+    },
+    "optional_fallback": {
+      "model_id": "gemini-3.8-flash-lite-tts",
+      "enabled": false,
+      "verification_status": "PENDING_OFFICIAL_VERIFICATION",
+      "audition_approved": false,
+      "allow_mixed_model_in_same_batch": false,
+      "reported_free_tier_quota_unverified": {
+        "rpm": 3,
+        "tpm": 10000,
+        "rpd": 10,
+        "notes": "Separate quota bucket from primary model. Do NOT treat primary + fallback as a single interchangeable 20 RPD pool."
+      },
+      "recommended_min_request_spacing_seconds": 22
+    }
+  },
+  "voice_identity": {
+    "voice_id": null,
+    "voice_id_status": "PENDING_AUDITION",
+    "language": "id-ID",
+    "accent": "Indonesian natural standard",
+    "timbre": "TBD during voice audition (target: calm, cinematic, authoritative mid-low)",
+    "pitch_baseline": "natural_neutral",
+    "articulation": "clear_consonants_measured_endings",
+    "base_character": "Cinematic third-person narrator suitable across psychological horror, folklore, and true mystery"
+  },
+  "audio_output": {
+    "preferred_intermediate_format": "wav",
+    "native_api_unary_mime_type": "audio/wav",
+    "native_api_streaming_mime_type": "audio/l16",
+    "sample_rate_hz_native_api": 24000,
+    "bit_depth_native_api": 16,
+    "sample_rate_hz_mix_target": 48000,
+    "resample_note": "Gemini 3.8 TTS outputs 24 kHz mono 16-bit PCM WAV by default (supported custom sample rates: 24000/16000/8000 Hz). Preserve raw 24 kHz API output untouched; resample to 48 kHz only when creating narration_master.wav for video mixing.",
+    "channels_source": 1,
+    "channels_final_mix": 2,
+    "preserve_raw_api_output": true,
+    "forbid_speed_or_pitch_modification": true,
+    "voice_mp3_required": false
+  },
+  "documented_model_limits": {
+    "max_input_tokens_per_request": 8192,
+    "max_output_tokens_per_request": 16384,
+    "rpd_reset_schedule": "Midnight Pacific Time (America/Los_Angeles), enforced per project",
+    "free_tier_privacy_note": "On Gemini API Free Tier, prompts/inputs/outputs may be reviewed by humans and used to improve Google products."
+  },
+  "request_strategy": {
+    "target_requests_per_short": 1,
+    "max_shorts_per_day_target": 9,
+    "reserve_primary_rpd_for_retakes": 1,
+    "never_split_per_sentence": true,
+    "scheduler_mode": "serial_conservative",
+    "max_retries": 2
+  },
+  "cache": {
+    "algorithm": "sha256",
+    "cache_file_gitignored": "production/.tts-cache/vo.cache.json",
+    "quota_log_gitignored": "production/.tts-cache/.tts-quota-log.json",
+    "hash_inputs": [
+      "normalized_script_text",
+      "provider_name",
+      "endpoint_or_model_id",
+      "voice_id",
+      "language",
+      "voice_direction_payload",
+      "audio_output_config"
+    ]
+  },
+  "approved_style_presets_by_niche": {
+    "Horor & Misteri Psikologis": {
+      "default_emotion": "suspenseful",
+      "default_delivery": "restrained",
+      "default_pacing": "measured",
+      "default_intensity": "medium"
+    },
+    "Urban Legend & Folklore": {
+      "default_emotion": "curious",
+      "default_delivery": "calm",
+      "default_pacing": "measured",
+      "default_intensity": "medium"
+    },
+    "Kisah Nyata Misterius": {
+      "default_emotion": "serious",
+      "default_delivery": "documentary",
+      "default_pacing": "normal",
+      "default_intensity": "medium"
+    }
+  },
+  "pronunciation_notes": []
+}

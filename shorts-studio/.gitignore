@@ -1,0 +1,74 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+
+# TTS cache, quota logs & runtime state
+vo.cache.json
+.tts-quota-log.json
+.tts-quota-log.json.lock
+**/tts-cache/
+**/.tts-cache/
+**/.cache/
+*.quota.json
+
+# Node & Remotion
+node_modules/
+cartoon-short-kit/node_modules/
+cartoon-short-kit/.remotion-tmp/
+cartoon-short-kit/out/
+cartoon-short-kit/public/
+remotion-webpack-bundle-*
+puppeteer_dev_chrome_profile-*
+
+# Python isolated environments, caches & bytecode
+.venv/
+.venv-*/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Private reference media & extracted frame dumps
+references/*.mp4
+references/*.mov
+references/*.mkv
+references/*.webm
+references/*.mp3
+references/*.wav
+references/analysis/
+
+# Rendered outputs, audio binaries, backups & large production artifacts
+SIAP_UPLOAD/
+artifacts/
+production/batches/
+production/backups/
+production/audio-library/
+production/audio-prototypes/
+production/ep001_kamar_nomor_tujuh/
+production/ep002_token_listrik_kamar_04/
+production/**/renders/
+production/**/tmp/
+docs/audio-library-governance/quarantine/
+docs/audio-library-governance/licenses/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.bak
+*.tmp
+*.log
+
+# Upstream read-only repository clones
+skills-sources/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

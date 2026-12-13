@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "content_id": "example_short_001",
+  "fps": 30,
+  "rounding_policy": "Math.round(seconds * fps)",
+  "narrator_id": "narrator_main",
+  "language": "id-ID",
+  "audio_source": "narration_master.wav",
+  "duration_seconds": 0,
+  "duration_frames": 0,
+  "alignment_method": "UNALIGNED_TEMPLATE",
+  "alignment_note": "NEVER estimate word timestamps by evenly dividing sentence duration or syllable count.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Contoh,",
+      "narrator_id": "narrator_main",
+      "block_id": "B01",
+      "start_time": 0.0,
+      "end_time": 0.42,
+      "start_frame": 0,
+      "end_frame": 13,
+      "confidence": 1.0,
+      "alignment_status": "verified",
+      "delivery": "restrained",
+      "emphasis": false,
+      "is_foreign": false
+    }
+  ]
+}

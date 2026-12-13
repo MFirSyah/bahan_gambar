@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "studio": "Antigravity 3D Shorts Studio",
+  "description": "Single source of truth for vertical 9:16 video encoding, Remotion rendering, hardware safety, and QA limits (AMD Ryzen 5 2400G / 16 GB RAM / RX 570 4 GB / Windows 11).",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "target_duration_min_seconds": 60.0,
+    "target_duration_max_seconds": 80.0,
+    "max_duration_seconds": 90.0,
+    "codec": "libx264",
+    "expected_probe_codec": "h264",
+    "preset": "medium",
+    "crf": 20,
+    "pix_fmt": "yuv420p",
+    "colorspace": "bt709",
+    "color_primaries": "bt709",
+    "color_trc": "bt709",
+    "movflags": "+faststart"
+  },
+  "audio": {
+    "codec": "aac",
+    "bitrate": "192k",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "true_peak_ceiling_dbtp": -1.0,
+    "limiter_ceiling_dbtp": -1.3,
+    "silence_threshold_db": -45.0,
+    "silence_min_duration_s": 0.35
+  },
+  "remotion": {
+    "render_method": "chunked_renderFrames_system_ffmpeg",
+    "compositor_workaround_note": "Uses chunked renderFrames() -> lossless PNG + system FFmpeg muxing to avoid @remotion/compositor ffmpeg crash (0xC0000005) verified during EP001.",
+    "gl": "angle",
+    "concurrency": 2,
+    "chunk_size": 500,
+    "intermediate_image_format": "png",
+    "preview_still_scale": 0.5,
+    "final_render_scale": 1.0,
+    "min_valid_png_bytes": 1024,
+    "browser_timeout_ms": 180000,
+    "select_timeout_ms": 120000,
+    "default_chrome_executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "temp_root_relative": "cartoon-short-kit/.remotion-tmp"
+  },
+  "batch_queue": {
+    "max_parallel_renders": 1,
+    "max_episodes_per_batch": 9,
+    "keep_intermediates_default": false,
+    "estimated_render_minutes_per_episode": 8.7,
+    "estimated_intermediate_gib_per_episode": 3.7,
+    "build_all_before_render": true,
+    "continue_on_episode_error_default": true
+  },
+  "qa": {
+    "duration_tolerance_seconds": 0.25,
+    "max_unplanned_black_frames": 0,
+    "max_unplanned_frozen_span_frames": 12,
+    "black_frame_luma_threshold": 0.04,
+    "white_frame_luma_threshold": 0.93,
+    "frozen_frame_diff_threshold": 0.02,
+    "require_zero_decode_errors": true,
+    "require_zero_subtitle_clipping": true,
+    "require_no_box_subtitles": true,
+    "loudness_warn_range_lufs": [-20.0, -13.5]
+  }
+}
